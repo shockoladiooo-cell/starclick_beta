@@ -44,17 +44,18 @@ install_xtool() {
       url="https://github.com/xtool-org/xtool/releases/download/${XTOOL_VERSION}/xtool.app.zip"
       say "Downloading xtool $XTOOL_VERSION for macOS..." >&2
       curl -fsSL --retry 3 -o "$cache/xtool.app.zip" "$url" >&2
-      rm -rf "$cache/xtool.app.extracted"
-      mkdir -p "$cache/xtool.app.extracted"
-      unzip -q -o "$cache/xtool.app.zip" -d "$cache/xtool.app.extracted" >&2
+      rm -rf "$cache/extracted"
+      mkdir -p "$cache/extracted"
+      unzip -q -o "$cache/xtool.app.zip" -d "$cache/extracted" >&2
       local app
-      app="$(find "$cache/xtool.app.extracted" -maxdepth 2 -name 'xtool.app' -type d | head -n 1)"
+      app="$(find "$cache/extracted" -maxdepth 2 -name 'xtool.app' -type d | head -n 1)"
       [ -n "$app" ] || { echo "xtool.app missing from archive" >&2; return 1; }
       xattr -dr com.apple.quarantine "$app" 2>/dev/null || true
       # IMPORTANT: Contents/MacOS/xtool starts the GUI unless XTL_CLI=1 is set (it would
-      # hang headless CI forever). Contents/Resources/bin/xtool is the official CLI wrapper
-      # that sets XTL_CLI=1 and then execs the same binary.
-      printf '#!/usr/bin/env bash\nexec "%s/Contents/Resources/bin/xtool" "$@"\n' "$app" > "$bin"
+      # hang headless CI forever). The bundle's Resources/bin/xtool wrapper sets XTL_CLI=1
+      # but derives the app path by stripping at the first ".app", which breaks when an
+      # extraction directory contains ".app" in its name — so set XTL_CLI=1 ourselves.
+      printf '#!/usr/bin/env bash\nexport XTL_CLI=1\nexec "%s/Contents/MacOS/xtool" "$@"\n' "$app" > "$bin"
       chmod +x "$bin"
       ;;
     Linux)
