@@ -8,11 +8,8 @@
 # Requirements:
 #   macOS: Xcode installed and selected (xcode-select). No Apple login is needed for an
 #          unsigned IPA. This is the supported way to get the IPA.
-#   Linux/WSL: Swift 6.4, `xtool auth login`, and Xcode installed via
-#          `xtool xcode install /path/to/Xcode.xip` (Xcode.xip is a login-gated Apple
-#          download from https://developer.apple.com/download/all/?q=Xcode).
-#          Note: this Unity export's GameAssembly phase runs macOS-only IL2CPP binaries,
-#          so even on Linux/WSL it cannot be compiled there; build on macOS instead.
+#   Linux/WSL: see Docs/MOBILE_BUILD.md (needs Xcode.xip; not usable for this Unity export
+#          because its GameAssembly phase runs macOS-only IL2CPP binaries).
 #
 # Usage:
 #   Tools/mobile/build_ipa_xtool.sh [project-dir] [output-dir] [scheme]
@@ -46,15 +43,18 @@ install_xtool() {
     Darwin)
       url="https://github.com/xtool-org/xtool/releases/download/${XTOOL_VERSION}/xtool.app.zip"
       say "Downloading xtool $XTOOL_VERSION for macOS..." >&2
-      curl -fL --retry 3 -o "$cache/xtool.app.zip" "$url" >&2
-      rm -rf "$cache/xtool.app" "$cache/xtool.app.extracted"
+      curl -fsSL --retry 3 -o "$cache/xtool.app.zip" "$url" >&2
+      rm -rf "$cache/xtool.app.extracted"
       mkdir -p "$cache/xtool.app.extracted"
       unzip -q -o "$cache/xtool.app.zip" -d "$cache/xtool.app.extracted" >&2
       local app
       app="$(find "$cache/xtool.app.extracted" -maxdepth 2 -name 'xtool.app' -type d | head -n 1)"
       [ -n "$app" ] || { echo "xtool.app missing from archive" >&2; return 1; }
       xattr -dr com.apple.quarantine "$app" 2>/dev/null || true
-      printf '#!/usr/bin/env bash\nexec "%s/Contents/MacOS/xtool" "$@"\n' "$app" > "$bin"
+      # IMPORTANT: Contents/MacOS/xtool starts the GUI unless XTL_CLI=1 is set (it would
+      # hang headless CI forever). Contents/Resources/bin/xtool is the official CLI wrapper
+      # that sets XTL_CLI=1 and then execs the same binary.
+      printf '#!/usr/bin/env bash\nexec "%s/Contents/Resources/bin/xtool" "$@"\n' "$app" > "$bin"
       chmod +x "$bin"
       ;;
     Linux)
@@ -64,7 +64,7 @@ install_xtool() {
         *) echo "Unsupported architecture: $arch" >&2; return 1 ;;
       esac
       say "Downloading xtool $XTOOL_VERSION for Linux..." >&2
-      curl -fL --retry 3 -o "$cache/xtool.AppImage" "$url" >&2
+      curl -fsSL --retry 3 -o "$cache/xtool.AppImage" "$url" >&2
       chmod +x "$cache/xtool.AppImage"
       # The AppImage needs FUSE; APPIMAGE_EXTRACT_AND_RUN works without it (WSL, containers).
       printf '#!/usr/bin/env bash\nexport APPIMAGE_EXTRACT_AND_RUN="${APPIMAGE_EXTRACT_AND_RUN:-1}"\nexec "%s" "$@"\n' \
@@ -79,6 +79,19 @@ install_xtool() {
   echo "$bin"
 }
 
+# Runs a command with a hard time limit (seconds); kills it if it does not return in time.
+run_with_timeout() {
+  local secs="$1"; shift
+  "$@" &
+  local pid=$!
+  ( sleep "$secs"; kill -9 "$pid" 2>/dev/null ) &
+  local watcher=$!
+  local rc=0
+  wait "$pid" || rc=$?
+  kill "$watcher" 2>/dev/null || true
+  return "$rc"
+}
+
 if [ -n "${XTOOL:-}" ] && [ -x "${XTOOL}" ]; then
   XTOOL_BIN="$XTOOL"
 elif command -v xtool >/dev/null 2>&1; then
@@ -86,7 +99,8 @@ elif command -v xtool >/dev/null 2>&1; then
 else
   XTOOL_BIN="$(install_xtool)" || fail "Could not obtain xtool $XTOOL_VERSION."
 fi
-say "xtool: $("$XTOOL_BIN" --version 2>/dev/null | head -n 1 || echo 'unknown version')"
+VERSION_TEXT="$(run_with_timeout 30 "$XTOOL_BIN" --version 2>/dev/null | head -n 1 || true)"
+say "xtool: ${VERSION_TEXT:-unknown} ($XTOOL_BIN)"
 
 # --- 2. Toolchain / Xcode checks --------------------------------------------------------
 case "$(uname -s)" in
@@ -112,24 +126,44 @@ YML
 fi
 
 # --- 4. Build with xtool ----------------------------------------------------------------
-LOG="$OUTPUT_DIR/xtool-build.log"
-say "Building '$SCHEME' (Release) with xtool. The first run compiles IL2CPP and can take 20+ minutes."
-(
-  cd "$PROJECT_DIR"
-  "$XTOOL_BIN" dev build --configuration release --ipa --scheme "$SCHEME" 2>&1 | tee "$LOG"
-)
-STATUS=${PIPESTATUS[0]}
-[ "$STATUS" -eq 0 ] || fail "xtool dev build failed (exit $STATUS). Full log: $LOG"
+LOG="$OUTPUT_DIR/xtool-console.log"
+STATUS_FILE="$OUTPUT_DIR/xtool-exit-code.txt"
+rm -f "$STATUS_FILE"
+say "Building '$SCHEME' (Release) with xtool. IL2CPP compiles hundreds of generated C++ files; the first build is slow, cached objects make the next ones much faster."
 
-IPA="$(grep -E '^Wrote to .*\.ipa' "$LOG" | tail -n 1 | sed -E 's/^Wrote to //' || true)"
+if [ "$(uname -s)" = "Darwin" ] && command -v script >/dev/null 2>&1; then
+  # `script` gives xtool a pseudo-terminal so its progress is streamed line by line to the
+  # CI log (and saved to the transcript) instead of sitting in block-buffered stdout.
+  (
+    cd "$PROJECT_DIR"
+    script -q "$LOG" bash -c '"$1" dev build --configuration release --ipa --scheme "$2"; echo $? > "$3"' \
+      _ "$XTOOL_BIN" "$SCHEME" "$STATUS_FILE"
+  ) || true
+else
+  (
+    cd "$PROJECT_DIR"
+    set +e
+    "$XTOOL_BIN" dev build --configuration release --ipa --scheme "$SCHEME" 2>&1 | tee "$LOG"
+    echo "${PIPESTATUS[0]}" > "$STATUS_FILE"
+  ) || true
+fi
+
+STATUS="$(cat "$STATUS_FILE" 2>/dev/null || echo 1)"
+[ "$STATUS" = "0" ] || fail "xtool dev build failed (exit $STATUS). Log: $LOG"
+[ -f "$LOG" ] && say "xtool build finished, log: $LOG"
+
+IPA=""
+if [ -f "$LOG" ]; then
+  IPA="$(tr -d '\r' < "$LOG" | grep -E '^Wrote to .*\.ipa' | tail -n 1 | sed -E 's/^Wrote to //' || true)"
+fi
 if [ -n "$IPA" ] && [ "${IPA#/}" = "$IPA" ]; then
   IPA="$PROJECT_DIR/$IPA"
 fi
 if [ -z "$IPA" ] || [ ! -f "$IPA" ]; then
-  IPA="$(find "$PROJECT_DIR" -name '*.ipa' -type f -print 2>/dev/null | xargs -r ls -t 2>/dev/null | head -n 1 || true)"
+  IPA="$(find "$PROJECT_DIR" .. -maxdepth 6 -name '*.ipa' -type f -print 2>/dev/null | xargs -r ls -t 2>/dev/null | head -n 1 || true)"
 fi
-[ -n "$IPA" ] && [ -f "$IPA" ] || fail "xtool finished but no .ipa was found under $PROJECT_DIR. See $LOG."
+[ -n "$IPA" ] && [ -f "$IPA" ] || fail "xtool finished but no .ipa was found under $PROJECT_DIR. Log: $LOG"
 
 cp -f "$IPA" "$OUTPUT_DIR/StarClick-unsigned.ipa"
-say "IPA written to $OUTPUT_DIR/StarClick-unsigned.ipa"
+say "IPA written to $OUTPUT_DIR/StarClick-unsigned.ipa (from $IPA)"
 say "The IPA is unsigned. Install it with your sideloading tool, or sign it on a Mac (Xcode, or 'xtool dev build --ipa --sign' after 'xtool auth login')."

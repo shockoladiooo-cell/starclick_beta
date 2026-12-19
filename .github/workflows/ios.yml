@@ -6,6 +6,10 @@ name: iOS IPA
 # If the xtool beta fails on the Unity project, the job falls back to a plain
 # xcodebuild build (CODE_SIGNING_ALLOWED=NO) and packages Payload/*.app into an IPA.
 # The IPA and all build logs are uploaded as the "StarClick-ios-ipa" artifact.
+#
+# IL2CPP compiles ~640 generated C++ files, so the object cache (.il2cpp-cache, written by
+# Unity's GameAssembly phase) is persisted with actions/cache: a rebuild after a small game
+# edit only recompiles the generated files that actually changed.
 
 on:
   workflow_dispatch:
@@ -45,18 +49,28 @@ jobs:
         shell: bash
         run: bash Tools/ci/restore_ios_large_files.sh ios
 
+      - name: Create cache directory
+        shell: bash
+        run: mkdir -p .il2cpp-cache
+
+      - name: Restore IL2CPP object cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .il2cpp-cache
+          key: il2cpp-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            il2cpp-${{ runner.os }}-
+
       - name: Build IPA with xtool (using-xtool skill)
         id: xtool
         continue-on-error: true
+        timeout-minutes: 75
         shell: bash
-        run: |
-          bash Tools/mobile/build_ipa_xtool.sh ios Builds/IPA Unity-iPhone
-          rc=$?
-          echo "xtool_exit=$rc"
-          exit $rc
+        run: bash Tools/mobile/build_ipa_xtool.sh ios Builds/IPA Unity-iPhone
 
       - name: Fallback build with xcodebuild
         if: steps.xtool.outcome == 'failure'
+        timeout-minutes: 150
         shell: bash
         run: |
           set -euo pipefail
@@ -78,13 +92,21 @@ jobs:
           (cd ../Builds/IPA && zip -qry StarClick-unsigned.ipa Payload)
           ls -la ../Builds/IPA
 
+      - name: Save IL2CPP object cache
+        if: always() && !cancelled()
+        uses: actions/cache/save@v4
+        with:
+          path: .il2cpp-cache
+          key: il2cpp-${{ runner.os }}-${{ github.run_id }}
+
       - name: Collect artifacts
         if: always()
         shell: bash
         run: |
           mkdir -p out
           cp Builds/IPA/*.ipa out/ 2>/dev/null || true
-          cp Builds/IPA/xtool-build.log out/ 2>/dev/null || true
+          cp Builds/IPA/xtool-console.log out/ 2>/dev/null || true
+          cp Builds/IPA/xtool-exit-code.txt out/ 2>/dev/null || true
           cp xcodebuild.log out/ 2>/dev/null || true
           find out -maxdepth 1 -type f -exec ls -la {} + || true
 
