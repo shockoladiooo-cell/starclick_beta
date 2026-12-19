@@ -1,0 +1,135 @@
+#!/usr/bin/env bash
+# Builds an unsigned IPA from the Unity-exported Xcode project with xtool.
+#
+# The "using-xtool" skill describes xtool dev build --ipa for SwiftPM packages; the Unity
+# export is an Xcode project (.xcodeproj), so this script needs xtool 2.x, which added
+# Xcode project support (xtool 1.x only builds SwiftPM packages).
+#
+# Requirements:
+#   macOS: Xcode installed and selected (xcode-select). No Apple login is needed for an
+#          unsigned IPA. This is the supported way to get the IPA.
+#   Linux/WSL: Swift 6.4, `xtool auth login`, and Xcode installed via
+#          `xtool xcode install /path/to/Xcode.xip` (Xcode.xip is a login-gated Apple
+#          download from https://developer.apple.com/download/all/?q=Xcode).
+#          Note: this Unity export's GameAssembly phase runs macOS-only IL2CPP binaries,
+#          so even on Linux/WSL it cannot be compiled there; build on macOS instead.
+#
+# Usage:
+#   Tools/mobile/build_ipa_xtool.sh [project-dir] [output-dir] [scheme]
+# Defaults: Builds/iOS  Builds/IPA  Unity-iPhone
+set -euo pipefail
+
+XTOOL_VERSION="${XTOOL_VERSION:-2.0.0-beta.4}"
+PROJECT_DIR="${1:-Builds/iOS}"
+OUTPUT_DIR="${2:-Builds/IPA}"
+SCHEME="${3:-Unity-iPhone}"
+
+say() { printf '[xtool-ipa] %s\n' "$*"; }
+fail() { printf '[xtool-ipa] ERROR: %s\n' "$*" >&2; exit 1; }
+
+[ -d "$PROJECT_DIR/Unity-iPhone.xcodeproj" ] || fail \
+  "Unity Xcode project not found at $PROJECT_DIR/Unity-iPhone.xcodeproj. Export it first: StarClick -> Mobile -> Build iOS Xcode Project."
+PROJECT_DIR="$(cd "$PROJECT_DIR" && pwd)"
+mkdir -p "$OUTPUT_DIR"
+OUTPUT_DIR="$(cd "$OUTPUT_DIR" && pwd)"
+
+# --- 1. Locate or download the xtool CLI -----------------------------------------------
+install_xtool() {
+  local cache="${XDG_CACHE_HOME:-$HOME/.cache}/xtool-cli/$XTOOL_VERSION"
+  local bin="$cache/xtool"
+  if [ -x "$bin" ]; then echo "$bin"; return; fi
+  mkdir -p "$cache"
+  local os arch url
+  os="$(uname -s)"
+  arch="$(uname -m)"
+  case "$os" in
+    Darwin)
+      url="https://github.com/xtool-org/xtool/releases/download/${XTOOL_VERSION}/xtool.app.zip"
+      say "Downloading xtool $XTOOL_VERSION for macOS..." >&2
+      curl -fL --retry 3 -o "$cache/xtool.app.zip" "$url" >&2
+      rm -rf "$cache/xtool.app" "$cache/xtool.app.extracted"
+      mkdir -p "$cache/xtool.app.extracted"
+      unzip -q -o "$cache/xtool.app.zip" -d "$cache/xtool.app.extracted" >&2
+      local app
+      app="$(find "$cache/xtool.app.extracted" -maxdepth 2 -name 'xtool.app' -type d | head -n 1)"
+      [ -n "$app" ] || { echo "xtool.app missing from archive" >&2; return 1; }
+      xattr -dr com.apple.quarantine "$app" 2>/dev/null || true
+      printf '#!/usr/bin/env bash\nexec "%s/Contents/MacOS/xtool" "$@"\n' "$app" > "$bin"
+      chmod +x "$bin"
+      ;;
+    Linux)
+      case "$arch" in
+        x86_64) url="https://github.com/xtool-org/xtool/releases/download/${XTOOL_VERSION}/xtool-x86_64.AppImage" ;;
+        aarch64|arm64) url="https://github.com/xtool-org/xtool/releases/download/${XTOOL_VERSION}/xtool-aarch64.AppImage" ;;
+        *) echo "Unsupported architecture: $arch" >&2; return 1 ;;
+      esac
+      say "Downloading xtool $XTOOL_VERSION for Linux..." >&2
+      curl -fL --retry 3 -o "$cache/xtool.AppImage" "$url" >&2
+      chmod +x "$cache/xtool.AppImage"
+      # The AppImage needs FUSE; APPIMAGE_EXTRACT_AND_RUN works without it (WSL, containers).
+      printf '#!/usr/bin/env bash\nexport APPIMAGE_EXTRACT_AND_RUN="${APPIMAGE_EXTRACT_AND_RUN:-1}"\nexec "%s" "$@"\n' \
+        "$cache/xtool.AppImage" > "$bin"
+      chmod +x "$bin"
+      ;;
+    *)
+      echo "Unsupported OS: $os (xtool runs on macOS and Linux/WSL)" >&2
+      return 1
+      ;;
+  esac
+  echo "$bin"
+}
+
+if [ -n "${XTOOL:-}" ] && [ -x "${XTOOL}" ]; then
+  XTOOL_BIN="$XTOOL"
+elif command -v xtool >/dev/null 2>&1; then
+  XTOOL_BIN="$(command -v xtool)"
+else
+  XTOOL_BIN="$(install_xtool)" || fail "Could not obtain xtool $XTOOL_VERSION."
+fi
+say "xtool: $("$XTOOL_BIN" --version 2>/dev/null | head -n 1 || echo 'unknown version')"
+
+# --- 2. Toolchain / Xcode checks --------------------------------------------------------
+case "$(uname -s)" in
+  Darwin)
+    command -v xcodebuild >/dev/null 2>&1 || fail \
+      "Xcode is not installed. Install Xcode from the Mac App Store, then run: sudo xcode-select -s /Applications/Xcode.app"
+    say "Xcode: $(xcodebuild -version 2>/dev/null | head -n 1 || echo 'unknown')"
+    ;;
+  Linux)
+    if ! "$XTOOL_BIN" xcode status 2>/dev/null | grep -q "Xcode status: installed"; then
+      fail "xtool has no Xcode on Linux/WSL. Download Xcode.xip from https://developer.apple.com/download/all/?q=Xcode with your Apple ID, then run: xtool xcode install /path/to/Xcode.xip"
+    fi
+    ;;
+esac
+
+# --- 3. xtool.yml (project + scheme) ----------------------------------------------------
+if [ ! -f "$PROJECT_DIR/xtool.yml" ]; then
+  cat > "$PROJECT_DIR/xtool.yml" <<YML
+version: 1
+project: Unity-iPhone.xcodeproj
+scheme: $SCHEME
+YML
+fi
+
+# --- 4. Build with xtool ----------------------------------------------------------------
+LOG="$OUTPUT_DIR/xtool-build.log"
+say "Building '$SCHEME' (Release) with xtool. The first run compiles IL2CPP and can take 20+ minutes."
+(
+  cd "$PROJECT_DIR"
+  "$XTOOL_BIN" dev build --configuration release --ipa --scheme "$SCHEME" 2>&1 | tee "$LOG"
+)
+STATUS=${PIPESTATUS[0]}
+[ "$STATUS" -eq 0 ] || fail "xtool dev build failed (exit $STATUS). Full log: $LOG"
+
+IPA="$(grep -E '^Wrote to .*\.ipa' "$LOG" | tail -n 1 | sed -E 's/^Wrote to //' || true)"
+if [ -n "$IPA" ] && [ "${IPA#/}" = "$IPA" ]; then
+  IPA="$PROJECT_DIR/$IPA"
+fi
+if [ -z "$IPA" ] || [ ! -f "$IPA" ]; then
+  IPA="$(find "$PROJECT_DIR" -name '*.ipa' -type f -print 2>/dev/null | xargs -r ls -t 2>/dev/null | head -n 1 || true)"
+fi
+[ -n "$IPA" ] && [ -f "$IPA" ] || fail "xtool finished but no .ipa was found under $PROJECT_DIR. See $LOG."
+
+cp -f "$IPA" "$OUTPUT_DIR/StarClick-unsigned.ipa"
+say "IPA written to $OUTPUT_DIR/StarClick-unsigned.ipa"
+say "The IPA is unsigned. Install it with your sideloading tool, or sign it on a Mac (Xcode, or 'xtool dev build --ipa --sign' after 'xtool auth login')."

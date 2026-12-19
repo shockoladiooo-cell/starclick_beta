@@ -1,0 +1,98 @@
+name: iOS IPA
+
+# Builds an unsigned StarClick IPA on a GitHub-hosted Apple Silicon macOS runner.
+# Primary builder: xtool 2.0.0-beta.4 (the "using-xtool" skill workflow:
+# `xtool dev build --configuration release --ipa --scheme Unity-iPhone`).
+# If the xtool beta fails on the Unity project, the job falls back to a plain
+# xcodebuild build (CODE_SIGNING_ALLOWED=NO) and packages Payload/*.app into an IPA.
+# The IPA and all build logs are uploaded as the "StarClick-ios-ipa" artifact.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'ios/**'
+      - 'Tools/**'
+      - '.github/workflows/ios.yml'
+
+concurrency:
+  group: ios-ipa-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build unsigned IPA
+    runs-on: macos-26
+    timeout-minutes: 240
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Toolchain info
+        shell: bash
+        run: |
+          uname -m
+          sw_vers
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-path
+          swift --version || true
+
+      - name: Restore large files (chunked for GitHub's 100 MB file limit)
+        shell: bash
+        run: bash Tools/ci/restore_ios_large_files.sh ios
+
+      - name: Build IPA with xtool (using-xtool skill)
+        id: xtool
+        continue-on-error: true
+        shell: bash
+        run: |
+          bash Tools/mobile/build_ipa_xtool.sh ios Builds/IPA Unity-iPhone
+          rc=$?
+          echo "xtool_exit=$rc"
+          exit $rc
+
+      - name: Fallback build with xcodebuild
+        if: steps.xtool.outcome == 'failure'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd ios
+          xcodebuild \
+            -project Unity-iPhone.xcodeproj \
+            -scheme Unity-iPhone \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath ../DerivedData \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build 2>&1 | tee ../xcodebuild.log
+          APP="$(find ../DerivedData/Build/Products/Release-iphoneos -maxdepth 1 -name '*.app' -type d | head -n 1)"
+          test -n "$APP"
+          echo "APP=$APP"
+          mkdir -p ../Builds/IPA/Payload
+          rm -rf ../Builds/IPA/Payload/*.app ../Builds/IPA/StarClick-unsigned.ipa
+          cp -R "$APP" ../Builds/IPA/Payload/
+          (cd ../Builds/IPA && zip -qry StarClick-unsigned.ipa Payload)
+          ls -la ../Builds/IPA
+
+      - name: Collect artifacts
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p out
+          cp Builds/IPA/*.ipa out/ 2>/dev/null || true
+          cp Builds/IPA/xtool-build.log out/ 2>/dev/null || true
+          cp xcodebuild.log out/ 2>/dev/null || true
+          find out -maxdepth 1 -type f -exec ls -la {} + || true
+
+      - name: Upload IPA and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: StarClick-ios-ipa
+          path: out/**
+          if-no-files-found: warn
+          retention-days: 14
