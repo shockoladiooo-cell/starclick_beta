@@ -138,16 +138,16 @@ static const int32_t s_InvokerIndices[48] =
 	14809,
 	14809,
 	14809,
-	3588,
+	3589,
 	14809,
 	14809,
 	14809,
 	14809,
 	18706,
 	18706,
-	5662,
+	5663,
 	18706,
-	6063,
+	6064,
 	18706,
 	18706,
 	30133,
@@ -155,7 +155,7 @@ static const int32_t s_InvokerIndices[48] =
 	31721,
 	31721,
 	18706,
-	5115,
+	5116,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Unity_InputSystem_ForUI_CodeGenModule;
 const Il2CppCodeGenModule g_Unity_InputSystem_ForUI_CodeGenModule = 

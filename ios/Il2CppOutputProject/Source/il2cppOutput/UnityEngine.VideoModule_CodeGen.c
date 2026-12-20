@@ -170,14 +170,14 @@ static const int32_t s_InvokerIndices[53] =
 	26645,
 	26645,
 	26647,
-	7387,
+	7388,
 	14386,
-	7387,
+	7388,
 	7404,
-	7387,
-	7385,
-	7387,
-	7373,
+	7388,
+	7386,
+	7388,
+	7374,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_VideoModule_CodeGenModule;
 const Il2CppCodeGenModule g_UnityEngine_VideoModule_CodeGenModule = 

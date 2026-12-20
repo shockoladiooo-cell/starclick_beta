@@ -96097,6 +96097,12 @@ void RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeOb
 	((Func)methodPointer)(obj, (RuntimeObject*)args[0], *((NetAddress_t2F585AC7C9A03E60B16A9E6E8E88A330A8283678*)args[1]), *((uint8_t*)args[2]), methodMetadata);
 }
 
+void RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_NetLobbyPlayer_tB7B1EB67F04C7E8C582D703E62136CBF3BA27D14_Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 (Il2CppMethodPointer methodPointer, const RuntimeMethod* methodMetadata, void* obj, void** args, void* returnAddress)
+{
+	typedef void (*Func)(void* obj, RuntimeObject* p1, NetLobbyPlayer_tB7B1EB67F04C7E8C582D703E62136CBF3BA27D14 p2, uint8_t p3, const RuntimeMethod* method);
+	((Func)methodPointer)(obj, (RuntimeObject*)args[0], *((NetLobbyPlayer_tB7B1EB67F04C7E8C582D703E62136CBF3BA27D14*)args[1]), *((uint8_t*)args[2]), methodMetadata);
+}
+
 void RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_NetworkObjectTypeId_tAF7296C2298E3918D989335FE9A0DA6FB479DBCC_Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 (Il2CppMethodPointer methodPointer, const RuntimeMethod* methodMetadata, void* obj, void** args, void* returnAddress)
 {
 	typedef void (*Func)(void* obj, RuntimeObject* p1, NetworkObjectTypeId_tAF7296C2298E3918D989335FE9A0DA6FB479DBCC p2, uint8_t p3, const RuntimeMethod* method);
@@ -120851,12 +120857,6 @@ void RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeOb
 {
 	typedef void (*Func)(void* obj, RuntimeObject* p1, NetAddress_t2F585AC7C9A03E60B16A9E6E8E88A330A8283678 p2, const RuntimeMethod* method);
 	((Func)methodPointer)(obj, (RuntimeObject*)args[0], *((NetAddress_t2F585AC7C9A03E60B16A9E6E8E88A330A8283678*)args[1]), methodMetadata);
-}
-
-void RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_NetLobbyPlayer_tB7B1EB67F04C7E8C582D703E62136CBF3BA27D14 (Il2CppMethodPointer methodPointer, const RuntimeMethod* methodMetadata, void* obj, void** args, void* returnAddress)
-{
-	typedef void (*Func)(void* obj, RuntimeObject* p1, NetLobbyPlayer_tB7B1EB67F04C7E8C582D703E62136CBF3BA27D14 p2, const RuntimeMethod* method);
-	((Func)methodPointer)(obj, (RuntimeObject*)args[0], *((NetLobbyPlayer_tB7B1EB67F04C7E8C582D703E62136CBF3BA27D14*)args[1]), methodMetadata);
 }
 
 void RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_NetworkBehaviourBuffer_t1D5095CE3B083BCB63F61CF7642B83ABC463486E (Il2CppMethodPointer methodPointer, const RuntimeMethod* methodMetadata, void* obj, void** args, void* returnAddress)
@@ -277935,6 +277935,7 @@ const InvokerMethod g_Il2CppInvokerPointers[31783] =
 	RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_LocalKeyword_tED7F563B432A5461E58CE7032AF6D1CD669CD0CB_Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3,
 	RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_RuntimeObject,
 	RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_NetAddress_t2F585AC7C9A03E60B16A9E6E8E88A330A8283678_Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3,
+	RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_NetLobbyPlayer_tB7B1EB67F04C7E8C582D703E62136CBF3BA27D14_Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3,
 	RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_NetworkObjectTypeId_tAF7296C2298E3918D989335FE9A0DA6FB479DBCC_Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3,
 	RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_NetworkPrefabId_tD353189021ABA05E620EE2F0BE67171A8C6F7AC9_RuntimeObject,
 	RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_NetworkSceneObjectId_t6FFFB4DB46AD2D91D5FE2CEDAA1AC607467530F6_RuntimeObject,
@@ -281949,7 +281950,6 @@ const InvokerMethod g_Il2CppInvokerPointers[31783] =
 	RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6,
 	RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9,
 	RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_NetAddress_t2F585AC7C9A03E60B16A9E6E8E88A330A8283678,
-	RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_NetLobbyPlayer_tB7B1EB67F04C7E8C582D703E62136CBF3BA27D14,
 	RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_NetworkBehaviourBuffer_t1D5095CE3B083BCB63F61CF7642B83ABC463486E,
 	RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_NetworkId_t55BD78F35465C7B51581907AC1DB01F8568237F2,
 	RuntimeInvoker_TrueVoid_t4861ACF8F4594C3437BB48B6E56783494B843915_RuntimeObject_NetworkInput_t8FB09045785B1BAE178F157ACE2B24EEC7E31231,
