@@ -4939,8 +4939,8 @@ static const Il2CppRGCTXDefinition s_rgctxValues[405] =
 };
 static TypeDefinitionIndex s_staticConstructorsToRunAtStartup[3] = 
 {
-	12888,
-	13227,
+	12889,
+	13228,
 	0,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Fusion_Common_CodeGenModule;

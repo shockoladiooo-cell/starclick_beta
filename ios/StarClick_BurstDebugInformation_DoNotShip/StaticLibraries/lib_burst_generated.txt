@@ -1,4 +1,4 @@
-Library: C:\StarClick_Unity_Build\Temp\BurstOutput\StaticLibraries\lib_burst_generated
+Library: D:\StarClick_Unity_Build\Temp\BurstOutput\StaticLibraries\lib_burst_generated
 --platform=iOS
 --minimum-os-version=
 --backend=burst-llvm-21
@@ -9,11 +9,11 @@ Library: C:\StarClick_Unity_Build\Temp\BurstOutput\StaticLibraries\lib_burst_gen
 --float-precision=Standard
 --target-framework=NetFramework
 --generate-link-xml=Temp\burst.link.xml
---temp-folder=C:\StarClick_Unity_Build\Temp\Burst
+--temp-folder=D:\StarClick_Unity_Build\Temp\Burst
 --generate-static-linkage-methods
 --key-folder=D:/UnityEditor/Editor/Data/PlaybackEngines/iOSSupport
---decode-folder=C:\StarClick_Unity_Build\Library\Burst
---output=C:\StarClick_Unity_Build\Temp\BurstOutput\StaticLibraries\lib_burst_generated
+--decode-folder=D:\StarClick_Unity_Build\Library\Burst
+--output=D:\StarClick_Unity_Build\Temp\BurstOutput\StaticLibraries\lib_burst_generated
 --pdb-search-paths=Temp/ManagedSymbols/
 
 --method=Unity.Burst.BurstCompiler+BurstCompilerHelper, Unity.Burst, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::IsBurstEnabled()--8c2be93e18276203cbd918daa2748a10
@@ -125,11 +125,11 @@ Library: C:\StarClick_Unity_Build\Temp\BurstOutput\StaticLibraries\lib_burst_gen
 --target-framework=NetFramework
 --float-mode=Fast
 --generate-link-xml=Temp\burst.link.xml
---temp-folder=C:\StarClick_Unity_Build\Temp\Burst
+--temp-folder=D:\StarClick_Unity_Build\Temp\Burst
 --generate-static-linkage-methods
 --key-folder=D:/UnityEditor/Editor/Data/PlaybackEngines/iOSSupport
---decode-folder=C:\StarClick_Unity_Build\Library\Burst
---output=C:\StarClick_Unity_Build\Temp\BurstOutput\StaticLibraries\lib_burst_generated
+--decode-folder=D:\StarClick_Unity_Build\Library\Burst
+--output=D:\StarClick_Unity_Build\Temp\BurstOutput\StaticLibraries\lib_burst_generated
 --pdb-search-paths=Temp/ManagedSymbols/
 
 --method=Unity.Jobs.IJobForExtensions+ForJobStruct`1[[UnityEngine.Rendering.Universal.ZBinningJob, Unity.RenderPipelines.Universal.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::Execute(UnityEngine.Rendering.Universal.ZBinningJob&, Unity.RenderPipelines.Universal.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|Unity.Jobs.LowLevel.Unsafe.JobRanges&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)--77fc393cb521ac129b1392d4eb94d29a

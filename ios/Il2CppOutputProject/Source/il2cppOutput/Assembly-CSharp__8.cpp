@@ -455,6 +455,7 @@ IL2CPP_EXTERN_C RuntimeClass* U3CSignInWithIdpU3Ed__85_tE6296D785EBC42BD87617729
 IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass48_0_tEF31D31FAFBAAFF7061A94E963DDDCC2F5BA18F2_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec_tF13E1AFCF4DAF72E3B4DDE73A65EE9AD0A6CDC0F_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* UITheme_tA7BE67FDF4040BB95CFD079FF129B2105F2CB577_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UiScale_tA40B8F7C6F6B0AC53FB52092A6E0B44D7BC102EB_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var;
@@ -6319,6 +6320,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DemoAdOverlay_t27CC46212F40BE12B217C24E150215
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GraphicRaycaster_t16FC39434AE5B47D3C2993134CDCF7F4AE6A6D7B_0_0_0_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_0_0_0_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UiScale_tA40B8F7C6F6B0AC53FB52092A6E0B44D7BC102EB_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1C1FA13998E2587EF2AB007B5897A2C6536F8B04);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -6379,6 +6381,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DemoAdOverlay_t27CC46212F40BE12B217C24E150215
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_21), (1920.0f), (1080.0f), NULL);
 		NullCheck(L_20);
 		CanvasScaler_set_referenceResolution_m793679B8505AF9BBF64F45D80AFE39F3F99FAB8D(L_20, L_21, NULL);
+		il2cpp_codegen_runtime_class_init_inline(UiScale_tA40B8F7C6F6B0AC53FB52092A6E0B44D7BC102EB_il2cpp_TypeInfo_var);
 		UiScale_Apply_m0852207BFC6A1F7AB729A186B50D293F8823219F(L_20, NULL);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_22 = V_0;
 		NullCheck(L_22);
@@ -23502,7 +23505,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SettingsService_get_DamageNumbers_mA6224
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SettingsService_get_UiScale_mB994711351F30998C872751CD1D5721A1995BEA6 (SettingsService_t54BE1DA1613855D187487941891852FA3E166940* __this, const RuntimeMethod* method) 
 {
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
 	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UiScale_tA40B8F7C6F6B0AC53FB52092A6E0B44D7BC102EB_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(UiScale_tA40B8F7C6F6B0AC53FB52092A6E0B44D7BC102EB_il2cpp_TypeInfo_var);
 		float L_0;
 		L_0 = UiScale_get_Effective_mE7E27E603FC5129924953F384F6ED1DA225765D4(NULL);
 		return L_0;
@@ -23891,7 +23901,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SettingsService_SetUiScale_m578AF3825077
 		L_0 = SettingsService_get_Data_m26514B7E22A2627C111D399ED598C0D8927E9884(__this, NULL);
 		float L_1 = ___0_scale;
 		float L_2;
-		L_2 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_1, (0.850000024f), (1.29999995f), NULL);
+		L_2 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_1, (0.850000024f), (1.10000002f), NULL);
 		NullCheck(L_0);
 		L_0->___uiScale = L_2;
 		SettingsService_Commit_mDA9B55A4FBBF8CA9775236D3DC2856F442EF2786(__this, NULL);
