@@ -41,6 +41,9 @@
   run `50689308629` (коммит `0084f08`, 21.12.2026) — success за 6 мин 43 с, IPA 725 918 098 байт,
   SHA256 `5840217b07fdece939de4ea3976a67496f1d752bfdb146d1f9338c2cfb8dddf5` (Patch 32);
   run `50603292322` (коммит `d0675c8`) — success, IPA 725 895 870 байт.
+- iOS использует только качество `Mobile` (`Mobile_Renderer` без SSAO): ресурсы SSAO в iOS-данных
+  Unity/URP вырезает штатно (так же в экспорте Patch 33, `4a4ac17`) — на отображение моделей на
+  iPhone это не влияет. Восстановленный URP-ассет с SSAO нужен для Windows-релиза (`PC_Renderer`).
 - В `ios/Il2CppOutputProject/IL2CPP/build/` теперь лежат обе папки хост-инструментов IL2CPP:
   `deploy_arm64` и `deploy_x86_64` (333 файла, 79,6 МБ; скопирована из Unity 6000.3.2f1
   `PlaybackEngines/iOSSupport/il2cpp/build/deploy_x86_64`). Для `macos-26` используется arm64,
