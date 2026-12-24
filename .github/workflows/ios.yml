@@ -13,6 +13,11 @@ name: iOS IPA
 
 on:
   workflow_dispatch:
+    inputs:
+      runner:
+        description: 'macOS runner label'
+        required: false
+        default: 'macos-26'
   push:
     branches: [main]
     paths:
@@ -30,7 +35,7 @@ permissions:
 jobs:
   build:
     name: Build unsigned IPA
-    runs-on: macos-15
+    runs-on: ${{ github.event.inputs.runner || 'macos-26' }}
     timeout-minutes: 240
     steps:
       - name: Checkout
