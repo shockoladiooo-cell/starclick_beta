@@ -11,7 +11,8 @@
 - `.github/workflows/ios.yml` (раннер `macos-26`, Apple Silicon, Xcode 26.6):
   1. `Tools/ci/restore_ios_large_files.sh ios` — склеивает файлы >100 МБ из 45-МБ кусков в
      `ios/_parts/` (сейчас это только `Libraries/libiPhone-lib.a`; GitHub не принимает файлы
-     больше 100 МБ). Скрипт универсальный: восстанавливает все группы `*.partNNN`.
+     больше 100 МБ). Скрипт универсальный: восстанавливает все группы
+     `ios/_parts/<путь>.partNNN` → `ios/<путь>`.
   2. Восстанавливает кэш объектов IL2CPP через `actions/cache` (`.il2cpp-cache`).
   3. **Build IPA with xtool** — `Tools/mobile/build_ipa_xtool.sh`: xtool 2.0.0-beta.4,
      `xtool dev build --configuration release --ipa --scheme Unity-iPhone` (таймаут 75 мин).
@@ -25,12 +26,12 @@
 ## Версия 0.2.2 (build code 4)
 
 - В `ios/` — экспорт **StarClick 0.2.2** (Unity 6000.3.2f1): `Info.plist`
-  `CFBundleShortVersionString 0.2.2`, `CFBundleVersion 4`, 3268 файлов.
+  `CFBundleShortVersionString 0.2.2`, `CFBundleVersion 4`, 3268 файлов, 1 427 013 902 Б.
 - Фрагментированный контент: тяжёлые ассеты (модели, Fankit, озвучка, скины, ранги, фоны)
   вынесены из сборки в AssetBundles и скачиваются с сервера при входе (стартовый гейт
   «Проверка обновлений…» → «Обновление файлов…» с прогресс-баром). Поэтому `Data/` в экспорте
   меньше: `resources.assets` 7,2 МБ и `resources.assets.resS` 47 МБ теперь лежат в репозитории
-  целиком, а в `_parts/` разбит только `Libraries/libiPhone-lib.a` (226 МБ, 5 кусков).
+  целиком, а в `_parts/` разбит только `Libraries/libiPhone-lib.a` (226 241 032 Б, 5 кусков).
 - Стартовый гейт: тёмная подложка под текстом, контрастные надписи, состояние «Не удалось
   загрузить файлы игры с сервера» вместо молчаливого прохода «Все файлы актуальны».
 - Отдельный полноэкранный экран подбора, облачные сохранения без Firebase/Google
@@ -41,7 +42,23 @@
 
 ## Последняя сборка
 
-- Run (0.2.2): ожидает запуска workflow после push.
+- Run **52489859627** (`workflow_dispatch`, `runner=macos-26-intel`, коммит `73f5945`, 29.12.2026
+  09:19:48–09:27:46 UTC): **success** за **7 мин 58 с**; шаг **Build IPA with xtool** —
+  success (xtool 2.0.0-beta.4, fallback xcodebuild пропущен), кэш IL2CPP восстановлен и сохранён.
+  IPA: `StarClick-unsigned.ipa`, **183 778 226 байт**, SHA256
+  `3f72c2ba055a3c6a3d598c7a08c16068ad4951f633037ef189d0febb344a60d4`, 59 записей, zip
+  integrity OK; внутри `Payload/StarClick.app` (`com.brawkl.starclick`, версия **0.2.2**,
+  `CFBundleVersion 4`, iOS 15.0+, arm64 — и `StarClick`, и `UnityFramework`, ad-hoc подпись).
+  Артефакт `StarClick-ios-ipa` (id 18132226023, 57 976 008 байт): `StarClick-unsigned.ipa`,
+  `xtool-console.log`, `xtool-exit-code.txt` (0). Локально: `Builds\iOS\StarClick-unsigned.ipa`
+  и `Builds\Release\iOS\StarClick-unsigned.ipa`.
+- Первый запуск 0.2.2 — run **52483951288** (`macos-26-intel`, коммит `777b46f`): **failure** —
+  в `restore_ios_large_files.sh` была ошибка: `libiPhone-lib.a` склеивался в
+  `ios/_parts/Libraries/libiPhone-lib.a` вместо `ios/Libraries/libiPhone-lib.a`, поэтому xtool и
+  fallback-xcodebuild падали на линковке (`ld: library 'iPhone-lib' not found`). Исправлено в
+  коммите `73f5945`; кэш IL2CPP от этого запуска (IL2CPP-часть уже была собрана) переиспользован
+  следующим run. Push-запуск `52489825239` (macos-26) отменён dispatch-запуском (concurrency),
+  push-run `52480592338` (macos-26) — GitHub через 15 мин (capacity constraints macOS arm64).
 
 ## Предыдущие сборки (0.2.0 / Patch 33b)
 
