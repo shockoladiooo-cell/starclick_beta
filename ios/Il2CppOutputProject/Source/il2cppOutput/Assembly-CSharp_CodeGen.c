@@ -257,6 +257,7 @@ extern void ProgressBarView__cctor_m8305A2B677A6F39EBF6F5775C8CE8D3039751648 (vo
 extern void RankInfo_Progress_m1020698218A4AB6862554A67E4692ADEF9162209 (void);
 extern void Ranks_Get_m8DFD2C53070520C7ACFF4BE9BA32C35DD9BC988D (void);
 extern void Ranks_Name_mEA15E57A8DD137639003C6B6854AA56177BCABBF (void);
+extern void Ranks_ResetCache_mCC39A1967374E2875FAAF6996B322D1B64DF1269 (void);
 extern void Ranks_SpriteFor_mC5A3F72A899DFC9DCCEBF581E5223892CCEB918E (void);
 extern void Ranks_SpriteFor_mFE9FD128D6EE531A4BF3C2E6ED99AD34EDFF4F5F (void);
 extern void Ranks_Badge_m5ADBEFA9F7F60F8C763C817A26822BBDF71065C3 (void);
@@ -1408,6 +1409,7 @@ extern void CurrencyBar_Create_mD7157589724AF0E156C8DF0E37895B5266D647BD (void);
 extern void CurrencyBar_Build_m0F18167FAC79733D4AB13178F923602F77B3B130 (void);
 extern void CurrencyBar_OnDestroy_mCB9332B8A50C1AA5D3F34166027735B54C10AD68 (void);
 extern void CurrencyBar_AddChip_m6F42848D48CD2766A1B9BC9572CA00EF6A00586D (void);
+extern void CurrencyBar_RefreshIcons_mF3C59AC73FE9A40E0591EF140443F0418FE0ACE6 (void);
 extern void CurrencyBar_OnProfileLoaded_mFDCE5A4F5DDD478323AC27B208515E082F1E878F (void);
 extern void CurrencyBar_OnCurrencyChanged_m59DA7BAD1762DA64ADEFAA77E538C9933B566DE0 (void);
 extern void CurrencyBar_UpdateAll_m3949CDA993BBCDD4B0D024CE84E305BD03655D7A (void);
@@ -4631,7 +4633,7 @@ extern void HoldButton_ConsumePress_m951B36E31D31681D5526826193B3407630AFB9AA (v
 extern void HoldButton_ConsumeRelease_m02528E481703CC6921BF4D4A8906DF3ACDA2AA8A (void);
 extern void HoldButton__ctor_mA367C62ECB338F132CC77087A7A92B04BD2BD07D (void);
 extern void U3CPrivateImplementationDetailsU3E_ComputeStringHash_m6EA1F233618497AEFF8902A5EDFA24C74E2F2876 (void);
-static Il2CppMethodPointer s_methodPointers[4659] = 
+static Il2CppMethodPointer s_methodPointers[4661] = 
 {
 	UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033,
 	UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1,
@@ -4885,6 +4887,7 @@ static Il2CppMethodPointer s_methodPointers[4659] =
 	RankInfo_Progress_m1020698218A4AB6862554A67E4692ADEF9162209,
 	Ranks_Get_m8DFD2C53070520C7ACFF4BE9BA32C35DD9BC988D,
 	Ranks_Name_mEA15E57A8DD137639003C6B6854AA56177BCABBF,
+	Ranks_ResetCache_mCC39A1967374E2875FAAF6996B322D1B64DF1269,
 	Ranks_SpriteFor_mC5A3F72A899DFC9DCCEBF581E5223892CCEB918E,
 	Ranks_SpriteFor_mFE9FD128D6EE531A4BF3C2E6ED99AD34EDFF4F5F,
 	Ranks_Badge_m5ADBEFA9F7F60F8C763C817A26822BBDF71065C3,
@@ -6037,6 +6040,7 @@ static Il2CppMethodPointer s_methodPointers[4659] =
 	CurrencyBar_Build_m0F18167FAC79733D4AB13178F923602F77B3B130,
 	CurrencyBar_OnDestroy_mCB9332B8A50C1AA5D3F34166027735B54C10AD68,
 	CurrencyBar_AddChip_m6F42848D48CD2766A1B9BC9572CA00EF6A00586D,
+	CurrencyBar_RefreshIcons_mF3C59AC73FE9A40E0591EF140443F0418FE0ACE6,
 	CurrencyBar_OnProfileLoaded_mFDCE5A4F5DDD478323AC27B208515E082F1E878F,
 	CurrencyBar_OnCurrencyChanged_m59DA7BAD1762DA64ADEFAA77E538C9933B566DE0,
 	CurrencyBar_UpdateAll_m3949CDA993BBCDD4B0D024CE84E305BD03655D7A,
@@ -9302,13 +9306,13 @@ extern void CurrencyChangedEvent_get_Delta_m1C15E5DD02EF2261E0156EEBC63440F26846
 static Il2CppTokenAdjustorThunkPair s_adjustorThunks[6] = 
 {
 	{ 0x060000FA, RankInfo_Progress_m1020698218A4AB6862554A67E4692ADEF9162209_AdjustorThunk },
-	{ 0x060009A3, OnlineResult_get_HasData_mA12C416C151A2F3ADD7CD062CAB9593D6DFE6F77_AdjustorThunk },
-	{ 0x060009A6, OnlineResult_get_IsMissingIndex_mE9B2A48B5B95E0ECEA41EB5859A787C579650641_AdjustorThunk },
-	{ 0x06000D30, RewardBundle_get_IsEmpty_m2DC66AAEFCA7893B8217D3A30949066C0E117B6F_AdjustorThunk },
-	{ 0x06000D32, RewardBundle_WithItem_mF2E88A68E6815E2A66A772167911CDB30A14CFA3_AdjustorThunk },
-	{ 0x06000D33, CurrencyChangedEvent_get_Delta_m1C15E5DD02EF2261E0156EEBC63440F2684678F8_AdjustorThunk },
+	{ 0x060009A5, OnlineResult_get_HasData_mA12C416C151A2F3ADD7CD062CAB9593D6DFE6F77_AdjustorThunk },
+	{ 0x060009A8, OnlineResult_get_IsMissingIndex_mE9B2A48B5B95E0ECEA41EB5859A787C579650641_AdjustorThunk },
+	{ 0x06000D32, RewardBundle_get_IsEmpty_m2DC66AAEFCA7893B8217D3A30949066C0E117B6F_AdjustorThunk },
+	{ 0x06000D34, RewardBundle_WithItem_mF2E88A68E6815E2A66A772167911CDB30A14CFA3_AdjustorThunk },
+	{ 0x06000D35, CurrencyChangedEvent_get_Delta_m1C15E5DD02EF2261E0156EEBC63440F2684678F8_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[4659] = 
+static const int32_t s_InvokerIndices[4661] = 
 {
 	32664,
 	19150,
@@ -9562,6 +9566,7 @@ static const int32_t s_InvokerIndices[4659] =
 	12929,
 	30554,
 	30460,
+	32624,
 	30460,
 	26572,
 	20128,
@@ -10714,6 +10719,7 @@ static const int32_t s_InvokerIndices[4659] =
 	19150,
 	19150,
 	3320,
+	19150,
 	14758,
 	14461,
 	19150,
@@ -13974,15 +13980,15 @@ static const Il2CppTokenRangePair s_rgctxIndices[11] =
 {
 	{ 0x06000009, { 0, 3 } },
 	{ 0x0600000A, { 3, 9 } },
-	{ 0x0600065D, { 12, 5 } },
-	{ 0x06000D27, { 17, 2 } },
-	{ 0x06000D28, { 19, 2 } },
-	{ 0x06000D29, { 21, 4 } },
-	{ 0x06000EDF, { 25, 2 } },
-	{ 0x06000EE0, { 27, 1 } },
-	{ 0x06000EE1, { 28, 2 } },
-	{ 0x06000EE2, { 30, 3 } },
-	{ 0x06000EE3, { 33, 1 } },
+	{ 0x0600065F, { 12, 5 } },
+	{ 0x06000D29, { 17, 2 } },
+	{ 0x06000D2A, { 19, 2 } },
+	{ 0x06000D2B, { 21, 4 } },
+	{ 0x06000EE1, { 25, 2 } },
+	{ 0x06000EE2, { 27, 1 } },
+	{ 0x06000EE3, { 28, 2 } },
+	{ 0x06000EE4, { 30, 3 } },
+	{ 0x06000EE5, { 33, 1 } },
 };
 extern const uint32_t g_rgctx_AssetBundle_LoadAsset_TisT_t96E6ABB91172E54922E3933F9BA6D9FF094FD9A3_m2EB452E2077F521C3A4D4266FFD7A09240926C60;
 extern const uint32_t g_rgctx_T_t96E6ABB91172E54922E3933F9BA6D9FF094FD9A3;
@@ -14059,7 +14065,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
 const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
 {
 	"Assembly-CSharp.dll",
-	4659,
+	4661,
 	s_methodPointers,
 	6,
 	s_adjustorThunks,
