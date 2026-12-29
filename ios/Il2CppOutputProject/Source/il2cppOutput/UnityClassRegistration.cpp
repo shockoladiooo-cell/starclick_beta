@@ -205,14 +205,23 @@ class TimeManager; template <> void RegisterUnityClass<TimeManager>(const char*)
 class TrailRenderer; template <> void RegisterUnityClass<TrailRenderer>(const char*);
 class Transform; template <> void RegisterUnityClass<Transform>(const char*);
 class GridLayout; template <> void RegisterUnityClass<GridLayout>(const char*);
+namespace Physics { class ArticulationBody; } template <> void RegisterUnityClass<Physics::ArticulationBody>(const char*);
 class BoxCollider; template <> void RegisterUnityClass<BoxCollider>(const char*);
 class CapsuleCollider; template <> void RegisterUnityClass<CapsuleCollider>(const char*);
 class CharacterController; template <> void RegisterUnityClass<CharacterController>(const char*);
+namespace Unity { class CharacterJoint; } template <> void RegisterUnityClass<Unity::CharacterJoint>(const char*);
 class Collider; template <> void RegisterUnityClass<Collider>(const char*);
+namespace Unity { class ConfigurableJoint; } template <> void RegisterUnityClass<Unity::ConfigurableJoint>(const char*);
+class ConstantForce; template <> void RegisterUnityClass<ConstantForce>(const char*);
+namespace Unity { class FixedJoint; } template <> void RegisterUnityClass<Unity::FixedJoint>(const char*);
+namespace Unity { class HingeJoint; } template <> void RegisterUnityClass<Unity::HingeJoint>(const char*);
+namespace Unity { class Joint; } template <> void RegisterUnityClass<Unity::Joint>(const char*);
 class MeshCollider; template <> void RegisterUnityClass<MeshCollider>(const char*);
 class PhysicsManager; template <> void RegisterUnityClass<PhysicsManager>(const char*);
+class PhysicsMaterial; template <> void RegisterUnityClass<PhysicsMaterial>(const char*);
 class Rigidbody; template <> void RegisterUnityClass<Rigidbody>(const char*);
 class SphereCollider; template <> void RegisterUnityClass<SphereCollider>(const char*);
+namespace Unity { class SpringJoint; } template <> void RegisterUnityClass<Unity::SpringJoint>(const char*);
 class BoxCollider2D; template <> void RegisterUnityClass<BoxCollider2D>(const char*);
 class Collider2D; template <> void RegisterUnityClass<Collider2D>(const char*);
 class CompositeCollider2D; template <> void RegisterUnityClass<CompositeCollider2D>(const char*);
@@ -233,14 +242,13 @@ class VFXRenderer; template <> void RegisterUnityClass<VFXRenderer>(const char*)
 class VisualEffect; template <> void RegisterUnityClass<VisualEffect>(const char*);
 class VisualEffectAsset; template <> void RegisterUnityClass<VisualEffectAsset>(const char*);
 class VisualEffectObject; template <> void RegisterUnityClass<VisualEffectObject>(const char*);
-class VideoClip; template <> void RegisterUnityClass<VideoClip>(const char*);
 class VideoPlayer; template <> void RegisterUnityClass<VideoPlayer>(const char*);
 
 void RegisterAllClasses()
 {
 void RegisterBuiltinTypes();
 RegisterBuiltinTypes();
-	//Total: 105 non stripped classes
+	//Total: 113 non stripped classes
 	//0. Animation
 	RegisterUnityClass<Animation>("Animation");
 	//1. AnimationClip
@@ -391,65 +399,81 @@ RegisterBuiltinTypes();
 	RegisterUnityClass<Transform>("Core");
 	//74. GridLayout
 	RegisterUnityClass<GridLayout>("Grid");
-	//75. BoxCollider
+	//75. ArticulationBody
+	RegisterUnityClass<Physics::ArticulationBody>("Physics");
+	//76. BoxCollider
 	RegisterUnityClass<BoxCollider>("Physics");
-	//76. CapsuleCollider
+	//77. CapsuleCollider
 	RegisterUnityClass<CapsuleCollider>("Physics");
-	//77. CharacterController
+	//78. CharacterController
 	RegisterUnityClass<CharacterController>("Physics");
-	//78. Collider
+	//79. CharacterJoint
+	RegisterUnityClass<Unity::CharacterJoint>("Physics");
+	//80. Collider
 	RegisterUnityClass<Collider>("Physics");
-	//79. MeshCollider
+	//81. ConfigurableJoint
+	RegisterUnityClass<Unity::ConfigurableJoint>("Physics");
+	//82. ConstantForce
+	RegisterUnityClass<ConstantForce>("Physics");
+	//83. FixedJoint
+	RegisterUnityClass<Unity::FixedJoint>("Physics");
+	//84. HingeJoint
+	RegisterUnityClass<Unity::HingeJoint>("Physics");
+	//85. Joint
+	RegisterUnityClass<Unity::Joint>("Physics");
+	//86. MeshCollider
 	RegisterUnityClass<MeshCollider>("Physics");
-	//80. PhysicsManager
+	//87. PhysicsManager
 	RegisterUnityClass<PhysicsManager>("Physics");
-	//81. Rigidbody
+	//88. PhysicsMaterial
+	RegisterUnityClass<PhysicsMaterial>("Physics");
+	//89. Rigidbody
 	RegisterUnityClass<Rigidbody>("Physics");
-	//82. SphereCollider
+	//90. SphereCollider
 	RegisterUnityClass<SphereCollider>("Physics");
-	//83. BoxCollider2D
+	//91. SpringJoint
+	RegisterUnityClass<Unity::SpringJoint>("Physics");
+	//92. BoxCollider2D
 	RegisterUnityClass<BoxCollider2D>("Physics2D");
-	//84. Collider2D
+	//93. Collider2D
 	RegisterUnityClass<Collider2D>("Physics2D");
-	//85. CompositeCollider2D
+	//94. CompositeCollider2D
 	RegisterUnityClass<CompositeCollider2D>("Physics2D");
-	//86. Physics2DSettings
+	//95. Physics2DSettings
 	RegisterUnityClass<Physics2DSettings>("Physics2D");
-	//87. PolygonCollider2D
+	//96. PolygonCollider2D
 	RegisterUnityClass<PolygonCollider2D>("Physics2D");
-	//88. Rigidbody2D
+	//97. Rigidbody2D
 	RegisterUnityClass<Rigidbody2D>("Physics2D");
-	//89. Terrain
+	//98. Terrain
 	RegisterUnityClass<Terrain>("Terrain");
-	//90. TerrainData
+	//99. TerrainData
 	RegisterUnityClass<TerrainData>("Terrain");
-	//91. Font
+	//100. Font
 	RegisterUnityClass<TextRendering::Font>("TextRendering");
-	//92. Tilemap
+	//101. Tilemap
 	RegisterUnityClass<Tilemap>("Tilemap");
-	//93. TilemapRenderer
+	//102. TilemapRenderer
 	RegisterUnityClass<TilemapRenderer>("Tilemap");
-	//94. Canvas
+	//103. Canvas
 	RegisterUnityClass<UI::Canvas>("UI");
-	//95. CanvasGroup
+	//104. CanvasGroup
 	RegisterUnityClass<UI::CanvasGroup>("UI");
-	//96. CanvasRenderer
+	//105. CanvasRenderer
 	RegisterUnityClass<UI::CanvasRenderer>("UI");
-	//97. UIRenderer
+	//106. UIRenderer
 	RegisterUnityClass<UIRenderer>("UIElements");
-	//98. VFXManager
+	//107. VFXManager
 	RegisterUnityClass<VFXManager>("VFX");
-	//99. VFXRenderer
+	//108. VFXRenderer
 	RegisterUnityClass<VFXRenderer>("VFX");
-	//100. VisualEffect
+	//109. VisualEffect
 	RegisterUnityClass<VisualEffect>("VFX");
-	//101. VisualEffectAsset
+	//110. VisualEffectAsset
 	RegisterUnityClass<VisualEffectAsset>("VFX");
-	//102. VisualEffectObject
+	//111. VisualEffectObject
 	RegisterUnityClass<VisualEffectObject>("VFX");
-	//103. VideoClip
-	RegisterUnityClass<VideoClip>("Video");
-	//104. VideoPlayer
+	//112. VideoPlayer
 	RegisterUnityClass<VideoPlayer>("Video");
 
 }

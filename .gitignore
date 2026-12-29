@@ -1,6 +1,4 @@
-# Large files restored from ios/_parts/*.partNNN by Tools/ci/restore_ios_large_files.sh
-ios/Data/resources.assets
-ios/Data/resources.assets.resS
+# Restored from ios/_parts/*.partNNN by Tools/ci/restore_ios_large_files.sh
 ios/Libraries/libiPhone-lib.a
 
 # Local build outputs

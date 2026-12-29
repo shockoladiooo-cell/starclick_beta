@@ -18,11 +18,13 @@ extern void AssetBundle_LoadAssetAsync_mDAE70E6DD6F9D5360A5D0C7A74F3989174C2FEDB
 extern void AssetBundle_LoadAssetWithSubAssets_m664A6B7E93502E26177F6C218FAB79A218DF841F (void);
 extern void AssetBundle_LoadAssetWithSubAssetsAsync_m8352895AE4BB09248808FCB3C66458DB911C1D7B (void);
 extern void AssetBundle_LoadAssetAsync_Internal_m2F3749CA103E883447AE6629E342D4C0D39A2FBE (void);
+extern void AssetBundle_Unload_m0A189871E61A0D6735A2B41B3360A1F0677B636B (void);
 extern void AssetBundle_LoadAssetWithSubAssets_Internal_m14AE2B2D7696182CBDF12087E8D3FEA867290DA8 (void);
 extern void AssetBundle_LoadAssetWithSubAssetsAsync_Internal_m9C189D40BB6E14EFB7432173EC273BE9C5E900D4 (void);
 extern void AssetBundle_LoadFromFile_Internal_Injected_m149E75A324D3AEBA867CB45A5A259173E5E9C1C2 (void);
 extern void AssetBundle_LoadAsset_Internal_Injected_m56FFF045DB5ADFCD3A678282E82E8D8099678C66 (void);
 extern void AssetBundle_LoadAssetAsync_Internal_Injected_m13D33DAEAC19FD9883ACB05A9FEB8A0BE1F0C0DF (void);
+extern void AssetBundle_Unload_Injected_m214D08772AB2E1E1136D1E6E96B843254BB756F0 (void);
 extern void AssetBundle_LoadAssetWithSubAssets_Internal_Injected_mADAA2526859EDBB86F46BDF61F87341F96C9F6EE (void);
 extern void AssetBundle_LoadAssetWithSubAssetsAsync_Internal_Injected_mB406176858234373C3BB3024D1EE8D32F8AD42B3 (void);
 extern void AssetBundleRequest_GetResult_mC1C60D584906835F86BF82C44E8B62B6EB9171D6 (void);
@@ -33,7 +35,7 @@ extern void AssetBundleRequest_GetResult_Injected_m41FCB0DDC7E8414DD9B154FE0E456
 extern void AssetBundleRequest_get_allAssets_Injected_m80FE904584004EE83D1CB530B094E79804F3FC0D (void);
 extern void BindingsMarshaller_ConvertToManaged_m60E5967E35A42789E7065CA1F53056F262D184F8 (void);
 extern void BindingsMarshaller_ConvertToNative_mE740DDD458BB5CAEB3211632B3011463893BEB1A (void);
-static Il2CppMethodPointer s_methodPointers[31] = 
+static Il2CppMethodPointer s_methodPointers[33] = 
 {
 	AssetBundle__ctor_m12989CA081324BB49ED893BDA5E3B4E758D61410,
 	AssetBundle_GetAllLoadedAssetBundles_Native_m67164021223D792B05A0D016EED0418D35EC8B7F,
@@ -51,11 +53,13 @@ static Il2CppMethodPointer s_methodPointers[31] =
 	NULL,
 	AssetBundle_LoadAssetWithSubAssetsAsync_m8352895AE4BB09248808FCB3C66458DB911C1D7B,
 	AssetBundle_LoadAssetAsync_Internal_m2F3749CA103E883447AE6629E342D4C0D39A2FBE,
+	AssetBundle_Unload_m0A189871E61A0D6735A2B41B3360A1F0677B636B,
 	AssetBundle_LoadAssetWithSubAssets_Internal_m14AE2B2D7696182CBDF12087E8D3FEA867290DA8,
 	AssetBundle_LoadAssetWithSubAssetsAsync_Internal_m9C189D40BB6E14EFB7432173EC273BE9C5E900D4,
 	AssetBundle_LoadFromFile_Internal_Injected_m149E75A324D3AEBA867CB45A5A259173E5E9C1C2,
 	AssetBundle_LoadAsset_Internal_Injected_m56FFF045DB5ADFCD3A678282E82E8D8099678C66,
 	AssetBundle_LoadAssetAsync_Internal_Injected_m13D33DAEAC19FD9883ACB05A9FEB8A0BE1F0C0DF,
+	AssetBundle_Unload_Injected_m214D08772AB2E1E1136D1E6E96B843254BB756F0,
 	AssetBundle_LoadAssetWithSubAssets_Internal_Injected_mADAA2526859EDBB86F46BDF61F87341F96C9F6EE,
 	AssetBundle_LoadAssetWithSubAssetsAsync_Internal_Injected_mB406176858234373C3BB3024D1EE8D32F8AD42B3,
 	AssetBundleRequest_GetResult_mC1C60D584906835F86BF82C44E8B62B6EB9171D6,
@@ -67,39 +71,41 @@ static Il2CppMethodPointer s_methodPointers[31] =
 	BindingsMarshaller_ConvertToManaged_m60E5967E35A42789E7065CA1F53056F262D184F8,
 	BindingsMarshaller_ConvertToNative_mE740DDD458BB5CAEB3211632B3011463893BEB1A,
 };
-static const int32_t s_InvokerIndices[31] = 
+static const int32_t s_InvokerIndices[33] = 
 {
-	18706,
-	31612,
-	31612,
-	23273,
-	29584,
+	19150,
+	32514,
+	32514,
+	23917,
+	30455,
 	-1,
-	5663,
-	5663,
+	5787,
+	5787,
 	-1,
-	5663,
+	5787,
 	-1,
 	-1,
-	5663,
+	5787,
 	-1,
-	5663,
-	5663,
-	5663,
-	5663,
-	23159,
-	23164,
-	23164,
-	23232,
-	23164,
-	18442,
-	18442,
-	18442,
-	14279,
-	29379,
-	29574,
-	29574,
-	29380,
+	5787,
+	5787,
+	14426,
+	5787,
+	5787,
+	23800,
+	23805,
+	23805,
+	27418,
+	23875,
+	23805,
+	18879,
+	18879,
+	18879,
+	14600,
+	30250,
+	30445,
+	30445,
+	30251,
 };
 static const Il2CppTokenRangePair s_rgctxIndices[5] = 
 {
@@ -136,7 +142,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_AssetBundleModule_CodeGe
 const Il2CppCodeGenModule g_UnityEngine_AssetBundleModule_CodeGenModule = 
 {
 	"UnityEngine.AssetBundleModule.dll",
-	31,
+	33,
 	s_methodPointers,
 	0,
 	NULL,

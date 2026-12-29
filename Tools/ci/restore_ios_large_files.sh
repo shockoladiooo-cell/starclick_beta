@@ -1,33 +1,35 @@
 #!/usr/bin/env bash
-# GitHub rejects any single file over 100 MB, so three files of the Unity iOS export are
-# stored as 45 MB chunks under ios/_parts/ and reassembled here before the Xcode build:
-#   Data/resources.assets, Data/resources.assets.resS, Libraries/libiPhone-lib.a
+# GitHub rejects any single file over 100 MB, so large files of the Unity iOS export are
+# stored as 45 MB chunks under ios/_parts/ and reassembled here before the Xcode build.
 # Usage: Tools/ci/restore_ios_large_files.sh [ios-dir]
 set -euo pipefail
 
 ROOT="${1:-ios}"
+PARTS="$ROOT/_parts"
 
-restore() {
-  local target="$1"
-  local pattern="$2"
+[ -d "$PARTS" ] || { echo "[restore] ERROR: $PARTS not found" >&2; exit 1; }
+
+restored=0
+while IFS= read -r target; do
+  [ -n "$target" ] || continue
+  rel="${target#$ROOT/}"
   if [ -f "$target" ]; then
-    echo "[restore] already present: $target ($(wc -c < "$target") bytes)"
-    return
+    echo "[restore] already present: $rel ($(wc -c < "$target") bytes)"
+    continue
   fi
-  local parts=()
-  while IFS= read -r line; do parts+=("$line"); done < <(ls -1 $pattern 2>/dev/null | sort)
-  if [ "${#parts[@]}" -eq 0 ]; then
-    echo "[restore] ERROR: no chunks match $pattern" >&2
-    exit 1
-  fi
+  mkdir -p "$(dirname "$target")"
   : > "$target"
-  local part
-  for part in "${parts[@]}"; do
+  count=0
+  while IFS= read -r part; do
     cat "$part" >> "$target"
-  done
-  echo "[restore] $target <- ${#parts[@]} chunks, $(wc -c < "$target") bytes"
-}
+    count=$((count + 1))
+  done < <(ls -1 "$PARTS/$rel".part* 2>/dev/null | sort)
+  echo "[restore] $rel <- $count chunks, $(wc -c < "$target") bytes"
+  restored=$((restored + 1))
+done < <(find "$PARTS" -type f -name '*.part*' | sed -E 's/\.part[0-9]+$//' | sort -u)
 
-restore "$ROOT/Data/resources.assets" "$ROOT/_parts/Data/resources.assets.part*"
-restore "$ROOT/Data/resources.assets.resS" "$ROOT/_parts/Data/resources.assets.resS.part*"
-restore "$ROOT/Libraries/libiPhone-lib.a" "$ROOT/_parts/Libraries/libiPhone-lib.a.part*"
+if [ "$restored" -eq 0 ]; then
+  echo "[restore] ERROR: no chunks found under $PARTS" >&2
+  exit 1
+fi
+echo "[restore] restored $restored file(s)"

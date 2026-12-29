@@ -870,6 +870,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Application_get_persistentDataPath_Injected();
 		Register_UnityEngine_Application_get_persistentDataPath_Injected();
 
+		//System.Void UnityEngine.Application::get_productName_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Application_get_productName_Injected();
+		Register_UnityEngine_Application_get_productName_Injected();
+
 		//System.Void UnityEngine.Application::get_streamingAssetsPath_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_Application_get_streamingAssetsPath_Injected();
 		Register_UnityEngine_Application_get_streamingAssetsPath_Injected();
@@ -896,6 +900,538 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.Application
 
+	//Start Registrations for type : UnityEngine.ArticulationBody
+
+		//System.Boolean UnityEngine.ArticulationBody::IsSleeping_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_IsSleeping_Injected();
+		Register_UnityEngine_ArticulationBody_IsSleeping_Injected();
+
+		//System.Boolean UnityEngine.ArticulationBody::get_automaticCenterOfMass_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_automaticCenterOfMass_Injected();
+		Register_UnityEngine_ArticulationBody_get_automaticCenterOfMass_Injected();
+
+		//System.Boolean UnityEngine.ArticulationBody::get_automaticInertiaTensor_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_automaticInertiaTensor_Injected();
+		Register_UnityEngine_ArticulationBody_get_automaticInertiaTensor_Injected();
+
+		//System.Boolean UnityEngine.ArticulationBody::get_immovable_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_immovable_Injected();
+		Register_UnityEngine_ArticulationBody_get_immovable_Injected();
+
+		//System.Boolean UnityEngine.ArticulationBody::get_isRoot_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_isRoot_Injected();
+		Register_UnityEngine_ArticulationBody_get_isRoot_Injected();
+
+		//System.Boolean UnityEngine.ArticulationBody::get_matchAnchors_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_matchAnchors_Injected();
+		Register_UnityEngine_ArticulationBody_get_matchAnchors_Injected();
+
+		//System.Boolean UnityEngine.ArticulationBody::get_useGravity_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_useGravity_Injected();
+		Register_UnityEngine_ArticulationBody_get_useGravity_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::GetDenseJacobian_Internal_Injected(System.IntPtr,UnityEngine.ArticulationJacobian&)
+		void Register_UnityEngine_ArticulationBody_GetDenseJacobian_Internal_Injected();
+		Register_UnityEngine_ArticulationBody_GetDenseJacobian_Internal_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::GetDofStartIndices_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_GetDofStartIndices_Injected();
+		Register_UnityEngine_ArticulationBody_GetDofStartIndices_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::GetDriveForces_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_GetDriveForces_Injected();
+		Register_UnityEngine_ArticulationBody_GetDriveForces_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::GetDriveTargetVelocities_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_GetDriveTargetVelocities_Injected();
+		Register_UnityEngine_ArticulationBody_GetDriveTargetVelocities_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::GetDriveTargets_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_GetDriveTargets_Injected();
+		Register_UnityEngine_ArticulationBody_GetDriveTargets_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::GetJointAccelerations_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_GetJointAccelerations_Injected();
+		Register_UnityEngine_ArticulationBody_GetJointAccelerations_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::GetJointCoriolisCentrifugalForces_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_GetJointCoriolisCentrifugalForces_Injected();
+		Register_UnityEngine_ArticulationBody_GetJointCoriolisCentrifugalForces_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::GetJointExternalForces_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&,System.Single)
+		void Register_UnityEngine_ArticulationBody_GetJointExternalForces_Injected();
+		Register_UnityEngine_ArticulationBody_GetJointExternalForces_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::GetJointForces_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_GetJointForces_Injected();
+		Register_UnityEngine_ArticulationBody_GetJointForces_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::GetJointGravityForces_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_GetJointGravityForces_Injected();
+		Register_UnityEngine_ArticulationBody_GetJointGravityForces_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::GetJointPositions_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_GetJointPositions_Injected();
+		Register_UnityEngine_ArticulationBody_GetJointPositions_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::GetJointVelocities_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_GetJointVelocities_Injected();
+		Register_UnityEngine_ArticulationBody_GetJointVelocities_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::get_dofCount_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_dofCount_Injected();
+		Register_UnityEngine_ArticulationBody_get_dofCount_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::get_index_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_index_Injected();
+		Register_UnityEngine_ArticulationBody_get_index_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::get_solverIterations_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_solverIterations_Injected();
+		Register_UnityEngine_ArticulationBody_get_solverIterations_Injected();
+
+		//System.Int32 UnityEngine.ArticulationBody::get_solverVelocityIterations_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_solverVelocityIterations_Injected();
+		Register_UnityEngine_ArticulationBody_get_solverVelocityIterations_Injected();
+
+		//System.Single UnityEngine.ArticulationBody::get_angularDamping_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_angularDamping_Injected();
+		Register_UnityEngine_ArticulationBody_get_angularDamping_Injected();
+
+		//System.Single UnityEngine.ArticulationBody::get_jointFriction_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_jointFriction_Injected();
+		Register_UnityEngine_ArticulationBody_get_jointFriction_Injected();
+
+		//System.Single UnityEngine.ArticulationBody::get_linearDamping_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_linearDamping_Injected();
+		Register_UnityEngine_ArticulationBody_get_linearDamping_Injected();
+
+		//System.Single UnityEngine.ArticulationBody::get_mass_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_mass_Injected();
+		Register_UnityEngine_ArticulationBody_get_mass_Injected();
+
+		//System.Single UnityEngine.ArticulationBody::get_maxAngularVelocity_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_maxAngularVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_get_maxAngularVelocity_Injected();
+
+		//System.Single UnityEngine.ArticulationBody::get_maxDepenetrationVelocity_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_maxDepenetrationVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_get_maxDepenetrationVelocity_Injected();
+
+		//System.Single UnityEngine.ArticulationBody::get_maxJointVelocity_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_maxJointVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_get_maxJointVelocity_Injected();
+
+		//System.Single UnityEngine.ArticulationBody::get_maxLinearVelocity_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_maxLinearVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_get_maxLinearVelocity_Injected();
+
+		//System.Single UnityEngine.ArticulationBody::get_sleepThreshold_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_sleepThreshold_Injected();
+		Register_UnityEngine_ArticulationBody_get_sleepThreshold_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::AddForceAtPosition_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Vector3&,UnityEngine.ForceMode)
+		void Register_UnityEngine_ArticulationBody_AddForceAtPosition_Injected();
+		Register_UnityEngine_ArticulationBody_AddForceAtPosition_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::AddForce_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.ForceMode)
+		void Register_UnityEngine_ArticulationBody_AddForce_Injected();
+		Register_UnityEngine_ArticulationBody_AddForce_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::AddRelativeForce_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.ForceMode)
+		void Register_UnityEngine_ArticulationBody_AddRelativeForce_Injected();
+		Register_UnityEngine_ArticulationBody_AddRelativeForce_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::AddRelativeTorque_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.ForceMode)
+		void Register_UnityEngine_ArticulationBody_AddRelativeTorque_Injected();
+		Register_UnityEngine_ArticulationBody_AddRelativeTorque_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::AddTorque_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.ForceMode)
+		void Register_UnityEngine_ArticulationBody_AddTorque_Injected();
+		Register_UnityEngine_ArticulationBody_AddTorque_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::GetAccumulatedForce_Injected(System.IntPtr,System.Single,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_GetAccumulatedForce_Injected();
+		Register_UnityEngine_ArticulationBody_GetAccumulatedForce_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::GetAccumulatedTorque_Injected(System.IntPtr,System.Single,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_GetAccumulatedTorque_Injected();
+		Register_UnityEngine_ArticulationBody_GetAccumulatedTorque_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::GetClosestPoint_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_GetClosestPoint_Injected();
+		Register_UnityEngine_ArticulationBody_GetClosestPoint_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::GetJointForcesForAcceleration_Injected(System.IntPtr,UnityEngine.ArticulationReducedSpace&,UnityEngine.ArticulationReducedSpace&)
+		void Register_UnityEngine_ArticulationBody_GetJointForcesForAcceleration_Injected();
+		Register_UnityEngine_ArticulationBody_GetJointForcesForAcceleration_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::GetPointVelocity_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_GetPointVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_GetPointVelocity_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::GetRelativePointVelocity_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_GetRelativePointVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_GetRelativePointVelocity_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::PublishTransform_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_PublishTransform_Injected();
+		Register_UnityEngine_ArticulationBody_PublishTransform_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::ResetCenterOfMass_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_ResetCenterOfMass_Injected();
+		Register_UnityEngine_ArticulationBody_ResetCenterOfMass_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::ResetInertiaTensor_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_ResetInertiaTensor_Injected();
+		Register_UnityEngine_ArticulationBody_ResetInertiaTensor_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::SetDriveDamping_Injected(System.IntPtr,UnityEngine.ArticulationDriveAxis,System.Single)
+		void Register_UnityEngine_ArticulationBody_SetDriveDamping_Injected();
+		Register_UnityEngine_ArticulationBody_SetDriveDamping_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::SetDriveForceLimit_Injected(System.IntPtr,UnityEngine.ArticulationDriveAxis,System.Single)
+		void Register_UnityEngine_ArticulationBody_SetDriveForceLimit_Injected();
+		Register_UnityEngine_ArticulationBody_SetDriveForceLimit_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::SetDriveLimits_Injected(System.IntPtr,UnityEngine.ArticulationDriveAxis,System.Single,System.Single)
+		void Register_UnityEngine_ArticulationBody_SetDriveLimits_Injected();
+		Register_UnityEngine_ArticulationBody_SetDriveLimits_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::SetDriveStiffness_Injected(System.IntPtr,UnityEngine.ArticulationDriveAxis,System.Single)
+		void Register_UnityEngine_ArticulationBody_SetDriveStiffness_Injected();
+		Register_UnityEngine_ArticulationBody_SetDriveStiffness_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::SetDriveTargetVelocities_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_SetDriveTargetVelocities_Injected();
+		Register_UnityEngine_ArticulationBody_SetDriveTargetVelocities_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::SetDriveTargetVelocity_Injected(System.IntPtr,UnityEngine.ArticulationDriveAxis,System.Single)
+		void Register_UnityEngine_ArticulationBody_SetDriveTargetVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_SetDriveTargetVelocity_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::SetDriveTarget_Injected(System.IntPtr,UnityEngine.ArticulationDriveAxis,System.Single)
+		void Register_UnityEngine_ArticulationBody_SetDriveTarget_Injected();
+		Register_UnityEngine_ArticulationBody_SetDriveTarget_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::SetDriveTargets_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_SetDriveTargets_Injected();
+		Register_UnityEngine_ArticulationBody_SetDriveTargets_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::SetJointAccelerations_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_SetJointAccelerations_Injected();
+		Register_UnityEngine_ArticulationBody_SetJointAccelerations_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::SetJointForces_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_SetJointForces_Injected();
+		Register_UnityEngine_ArticulationBody_SetJointForces_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::SetJointPositions_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_SetJointPositions_Injected();
+		Register_UnityEngine_ArticulationBody_SetJointPositions_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::SetJointVelocities_Injected(System.IntPtr,UnityEngine.Bindings.BlittableListWrapper&)
+		void Register_UnityEngine_ArticulationBody_SetJointVelocities_Injected();
+		Register_UnityEngine_ArticulationBody_SetJointVelocities_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::Sleep_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_Sleep_Injected();
+		Register_UnityEngine_ArticulationBody_Sleep_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::TeleportRoot_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Quaternion&)
+		void Register_UnityEngine_ArticulationBody_TeleportRoot_Injected();
+		Register_UnityEngine_ArticulationBody_TeleportRoot_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::WakeUp_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_WakeUp_Injected();
+		Register_UnityEngine_ArticulationBody_WakeUp_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_anchorPosition_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_get_anchorPosition_Injected();
+		Register_UnityEngine_ArticulationBody_get_anchorPosition_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_anchorRotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_ArticulationBody_get_anchorRotation_Injected();
+		Register_UnityEngine_ArticulationBody_get_anchorRotation_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_angularVelocity_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_get_angularVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_get_angularVelocity_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_centerOfMass_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_get_centerOfMass_Injected();
+		Register_UnityEngine_ArticulationBody_get_centerOfMass_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_driveForce_Injected(System.IntPtr,UnityEngine.ArticulationReducedSpace&)
+		void Register_UnityEngine_ArticulationBody_get_driveForce_Injected();
+		Register_UnityEngine_ArticulationBody_get_driveForce_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_excludeLayers_Injected(System.IntPtr,UnityEngine.LayerMask&)
+		void Register_UnityEngine_ArticulationBody_get_excludeLayers_Injected();
+		Register_UnityEngine_ArticulationBody_get_excludeLayers_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_includeLayers_Injected(System.IntPtr,UnityEngine.LayerMask&)
+		void Register_UnityEngine_ArticulationBody_get_includeLayers_Injected();
+		Register_UnityEngine_ArticulationBody_get_includeLayers_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_inertiaTensorRotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_ArticulationBody_get_inertiaTensorRotation_Injected();
+		Register_UnityEngine_ArticulationBody_get_inertiaTensorRotation_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_inertiaTensor_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_get_inertiaTensor_Injected();
+		Register_UnityEngine_ArticulationBody_get_inertiaTensor_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_jointAcceleration_Injected(System.IntPtr,UnityEngine.ArticulationReducedSpace&)
+		void Register_UnityEngine_ArticulationBody_get_jointAcceleration_Injected();
+		Register_UnityEngine_ArticulationBody_get_jointAcceleration_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_jointForce_Injected(System.IntPtr,UnityEngine.ArticulationReducedSpace&)
+		void Register_UnityEngine_ArticulationBody_get_jointForce_Injected();
+		Register_UnityEngine_ArticulationBody_get_jointForce_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_jointPosition_Injected(System.IntPtr,UnityEngine.ArticulationReducedSpace&)
+		void Register_UnityEngine_ArticulationBody_get_jointPosition_Injected();
+		Register_UnityEngine_ArticulationBody_get_jointPosition_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_jointVelocity_Injected(System.IntPtr,UnityEngine.ArticulationReducedSpace&)
+		void Register_UnityEngine_ArticulationBody_get_jointVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_get_jointVelocity_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_linearVelocity_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_get_linearVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_get_linearVelocity_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_parentAnchorPosition_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_get_parentAnchorPosition_Injected();
+		Register_UnityEngine_ArticulationBody_get_parentAnchorPosition_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_parentAnchorRotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_ArticulationBody_get_parentAnchorRotation_Injected();
+		Register_UnityEngine_ArticulationBody_get_parentAnchorRotation_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_worldCenterOfMass_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_get_worldCenterOfMass_Injected();
+		Register_UnityEngine_ArticulationBody_get_worldCenterOfMass_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_worldInertiaTensorMatrix_Injected(System.IntPtr,UnityEngine.Matrix4x4&)
+		void Register_UnityEngine_ArticulationBody_get_worldInertiaTensorMatrix_Injected();
+		Register_UnityEngine_ArticulationBody_get_worldInertiaTensorMatrix_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_xDrive_Injected(System.IntPtr,UnityEngine.ArticulationDrive&)
+		void Register_UnityEngine_ArticulationBody_get_xDrive_Injected();
+		Register_UnityEngine_ArticulationBody_get_xDrive_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_yDrive_Injected(System.IntPtr,UnityEngine.ArticulationDrive&)
+		void Register_UnityEngine_ArticulationBody_get_yDrive_Injected();
+		Register_UnityEngine_ArticulationBody_get_yDrive_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::get_zDrive_Injected(System.IntPtr,UnityEngine.ArticulationDrive&)
+		void Register_UnityEngine_ArticulationBody_get_zDrive_Injected();
+		Register_UnityEngine_ArticulationBody_get_zDrive_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_anchorPosition_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_set_anchorPosition_Injected();
+		Register_UnityEngine_ArticulationBody_set_anchorPosition_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_anchorRotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_ArticulationBody_set_anchorRotation_Injected();
+		Register_UnityEngine_ArticulationBody_set_anchorRotation_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_angularDamping_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_ArticulationBody_set_angularDamping_Injected();
+		Register_UnityEngine_ArticulationBody_set_angularDamping_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_angularVelocity_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_set_angularVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_set_angularVelocity_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_automaticCenterOfMass_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_ArticulationBody_set_automaticCenterOfMass_Injected();
+		Register_UnityEngine_ArticulationBody_set_automaticCenterOfMass_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_automaticInertiaTensor_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_ArticulationBody_set_automaticInertiaTensor_Injected();
+		Register_UnityEngine_ArticulationBody_set_automaticInertiaTensor_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_centerOfMass_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_set_centerOfMass_Injected();
+		Register_UnityEngine_ArticulationBody_set_centerOfMass_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_collisionDetectionMode_Injected(System.IntPtr,UnityEngine.CollisionDetectionMode)
+		void Register_UnityEngine_ArticulationBody_set_collisionDetectionMode_Injected();
+		Register_UnityEngine_ArticulationBody_set_collisionDetectionMode_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_excludeLayers_Injected(System.IntPtr,UnityEngine.LayerMask&)
+		void Register_UnityEngine_ArticulationBody_set_excludeLayers_Injected();
+		Register_UnityEngine_ArticulationBody_set_excludeLayers_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_immovable_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_ArticulationBody_set_immovable_Injected();
+		Register_UnityEngine_ArticulationBody_set_immovable_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_includeLayers_Injected(System.IntPtr,UnityEngine.LayerMask&)
+		void Register_UnityEngine_ArticulationBody_set_includeLayers_Injected();
+		Register_UnityEngine_ArticulationBody_set_includeLayers_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_inertiaTensorRotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_ArticulationBody_set_inertiaTensorRotation_Injected();
+		Register_UnityEngine_ArticulationBody_set_inertiaTensorRotation_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_inertiaTensor_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_set_inertiaTensor_Injected();
+		Register_UnityEngine_ArticulationBody_set_inertiaTensor_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_jointAcceleration_Injected(System.IntPtr,UnityEngine.ArticulationReducedSpace&)
+		void Register_UnityEngine_ArticulationBody_set_jointAcceleration_Injected();
+		Register_UnityEngine_ArticulationBody_set_jointAcceleration_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_jointForce_Injected(System.IntPtr,UnityEngine.ArticulationReducedSpace&)
+		void Register_UnityEngine_ArticulationBody_set_jointForce_Injected();
+		Register_UnityEngine_ArticulationBody_set_jointForce_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_jointFriction_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_ArticulationBody_set_jointFriction_Injected();
+		Register_UnityEngine_ArticulationBody_set_jointFriction_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_jointPosition_Injected(System.IntPtr,UnityEngine.ArticulationReducedSpace&)
+		void Register_UnityEngine_ArticulationBody_set_jointPosition_Injected();
+		Register_UnityEngine_ArticulationBody_set_jointPosition_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_jointType_Injected(System.IntPtr,UnityEngine.ArticulationJointType)
+		void Register_UnityEngine_ArticulationBody_set_jointType_Injected();
+		Register_UnityEngine_ArticulationBody_set_jointType_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_jointVelocity_Injected(System.IntPtr,UnityEngine.ArticulationReducedSpace&)
+		void Register_UnityEngine_ArticulationBody_set_jointVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_set_jointVelocity_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_linearDamping_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_ArticulationBody_set_linearDamping_Injected();
+		Register_UnityEngine_ArticulationBody_set_linearDamping_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_linearLockX_Injected(System.IntPtr,UnityEngine.ArticulationDofLock)
+		void Register_UnityEngine_ArticulationBody_set_linearLockX_Injected();
+		Register_UnityEngine_ArticulationBody_set_linearLockX_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_linearLockY_Injected(System.IntPtr,UnityEngine.ArticulationDofLock)
+		void Register_UnityEngine_ArticulationBody_set_linearLockY_Injected();
+		Register_UnityEngine_ArticulationBody_set_linearLockY_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_linearLockZ_Injected(System.IntPtr,UnityEngine.ArticulationDofLock)
+		void Register_UnityEngine_ArticulationBody_set_linearLockZ_Injected();
+		Register_UnityEngine_ArticulationBody_set_linearLockZ_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_linearVelocity_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_set_linearVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_set_linearVelocity_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_mass_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_ArticulationBody_set_mass_Injected();
+		Register_UnityEngine_ArticulationBody_set_mass_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_matchAnchors_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_ArticulationBody_set_matchAnchors_Injected();
+		Register_UnityEngine_ArticulationBody_set_matchAnchors_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_maxAngularVelocity_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_ArticulationBody_set_maxAngularVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_set_maxAngularVelocity_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_maxDepenetrationVelocity_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_ArticulationBody_set_maxDepenetrationVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_set_maxDepenetrationVelocity_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_maxJointVelocity_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_ArticulationBody_set_maxJointVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_set_maxJointVelocity_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_maxLinearVelocity_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_ArticulationBody_set_maxLinearVelocity_Injected();
+		Register_UnityEngine_ArticulationBody_set_maxLinearVelocity_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_parentAnchorPosition_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ArticulationBody_set_parentAnchorPosition_Injected();
+		Register_UnityEngine_ArticulationBody_set_parentAnchorPosition_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_parentAnchorRotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_ArticulationBody_set_parentAnchorRotation_Injected();
+		Register_UnityEngine_ArticulationBody_set_parentAnchorRotation_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_sleepThreshold_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_ArticulationBody_set_sleepThreshold_Injected();
+		Register_UnityEngine_ArticulationBody_set_sleepThreshold_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_solverIterations_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_ArticulationBody_set_solverIterations_Injected();
+		Register_UnityEngine_ArticulationBody_set_solverIterations_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_solverVelocityIterations_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_ArticulationBody_set_solverVelocityIterations_Injected();
+		Register_UnityEngine_ArticulationBody_set_solverVelocityIterations_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_swingYLock_Injected(System.IntPtr,UnityEngine.ArticulationDofLock)
+		void Register_UnityEngine_ArticulationBody_set_swingYLock_Injected();
+		Register_UnityEngine_ArticulationBody_set_swingYLock_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_swingZLock_Injected(System.IntPtr,UnityEngine.ArticulationDofLock)
+		void Register_UnityEngine_ArticulationBody_set_swingZLock_Injected();
+		Register_UnityEngine_ArticulationBody_set_swingZLock_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_twistLock_Injected(System.IntPtr,UnityEngine.ArticulationDofLock)
+		void Register_UnityEngine_ArticulationBody_set_twistLock_Injected();
+		Register_UnityEngine_ArticulationBody_set_twistLock_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_useGravity_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_ArticulationBody_set_useGravity_Injected();
+		Register_UnityEngine_ArticulationBody_set_useGravity_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_xDrive_Injected(System.IntPtr,UnityEngine.ArticulationDrive&)
+		void Register_UnityEngine_ArticulationBody_set_xDrive_Injected();
+		Register_UnityEngine_ArticulationBody_set_xDrive_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_yDrive_Injected(System.IntPtr,UnityEngine.ArticulationDrive&)
+		void Register_UnityEngine_ArticulationBody_set_yDrive_Injected();
+		Register_UnityEngine_ArticulationBody_set_yDrive_Injected();
+
+		//System.Void UnityEngine.ArticulationBody::set_zDrive_Injected(System.IntPtr,UnityEngine.ArticulationDrive&)
+		void Register_UnityEngine_ArticulationBody_set_zDrive_Injected();
+		Register_UnityEngine_ArticulationBody_set_zDrive_Injected();
+
+		//UnityEngine.ArticulationDofLock UnityEngine.ArticulationBody::get_linearLockX_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_linearLockX_Injected();
+		Register_UnityEngine_ArticulationBody_get_linearLockX_Injected();
+
+		//UnityEngine.ArticulationDofLock UnityEngine.ArticulationBody::get_linearLockY_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_linearLockY_Injected();
+		Register_UnityEngine_ArticulationBody_get_linearLockY_Injected();
+
+		//UnityEngine.ArticulationDofLock UnityEngine.ArticulationBody::get_linearLockZ_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_linearLockZ_Injected();
+		Register_UnityEngine_ArticulationBody_get_linearLockZ_Injected();
+
+		//UnityEngine.ArticulationDofLock UnityEngine.ArticulationBody::get_swingYLock_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_swingYLock_Injected();
+		Register_UnityEngine_ArticulationBody_get_swingYLock_Injected();
+
+		//UnityEngine.ArticulationDofLock UnityEngine.ArticulationBody::get_swingZLock_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_swingZLock_Injected();
+		Register_UnityEngine_ArticulationBody_get_swingZLock_Injected();
+
+		//UnityEngine.ArticulationDofLock UnityEngine.ArticulationBody::get_twistLock_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_twistLock_Injected();
+		Register_UnityEngine_ArticulationBody_get_twistLock_Injected();
+
+		//UnityEngine.ArticulationJointType UnityEngine.ArticulationBody::get_jointType_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_jointType_Injected();
+		Register_UnityEngine_ArticulationBody_get_jointType_Injected();
+
+		//UnityEngine.CollisionDetectionMode UnityEngine.ArticulationBody::get_collisionDetectionMode_Injected(System.IntPtr)
+		void Register_UnityEngine_ArticulationBody_get_collisionDetectionMode_Injected();
+		Register_UnityEngine_ArticulationBody_get_collisionDetectionMode_Injected();
+
+	//End Registrations for type : UnityEngine.ArticulationBody
+
 	//Start Registrations for type : UnityEngine.AssetBundle
 
 		//System.IntPtr UnityEngine.AssetBundle::LoadAssetAsync_Internal_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&,System.Type)
@@ -913,6 +1449,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.IntPtr UnityEngine.AssetBundle::LoadFromFile_Internal_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,System.UInt32,System.UInt64)
 		void Register_UnityEngine_AssetBundle_LoadFromFile_Internal_Injected();
 		Register_UnityEngine_AssetBundle_LoadFromFile_Internal_Injected();
+
+		//System.Void UnityEngine.AssetBundle::Unload_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_AssetBundle_Unload_Injected();
+		Register_UnityEngine_AssetBundle_Unload_Injected();
 
 		//UnityEngine.AssetBundle[] UnityEngine.AssetBundle::GetAllLoadedAssetBundles_Native()
 		void Register_UnityEngine_AssetBundle_GetAllLoadedAssetBundles_Native();
@@ -1079,6 +1619,14 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_Bounds_IntersectRayAABB();
 
 	//End Registrations for type : UnityEngine.Bounds
+
+	//Start Registrations for type : UnityEngine.BoxcastCommand
+
+		//System.Void UnityEngine.BoxcastCommand::ScheduleBoxcastBatch_Injected(Unity.Jobs.LowLevel.Unsafe.JobsUtility/JobScheduleParameters&,System.Void*,System.Int32,System.Void*,System.Int32,System.Int32,System.Int32,Unity.Jobs.JobHandle&)
+		void Register_UnityEngine_BoxcastCommand_ScheduleBoxcastBatch_Injected();
+		Register_UnityEngine_BoxcastCommand_ScheduleBoxcastBatch_Injected();
+
+	//End Registrations for type : UnityEngine.BoxcastCommand
 
 	//Start Registrations for type : UnityEngine.BoxCollider
 
@@ -1724,17 +2272,241 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.CanvasRenderer
 
+	//Start Registrations for type : UnityEngine.CapsulecastCommand
+
+		//System.Void UnityEngine.CapsulecastCommand::ScheduleCapsulecastBatch_Injected(Unity.Jobs.LowLevel.Unsafe.JobsUtility/JobScheduleParameters&,System.Void*,System.Int32,System.Void*,System.Int32,System.Int32,System.Int32,Unity.Jobs.JobHandle&)
+		void Register_UnityEngine_CapsulecastCommand_ScheduleCapsulecastBatch_Injected();
+		Register_UnityEngine_CapsulecastCommand_ScheduleCapsulecastBatch_Injected();
+
+	//End Registrations for type : UnityEngine.CapsulecastCommand
+
+	//Start Registrations for type : UnityEngine.CapsuleCollider
+
+		//System.Int32 UnityEngine.CapsuleCollider::get_direction_Injected(System.IntPtr)
+		void Register_UnityEngine_CapsuleCollider_get_direction_Injected();
+		Register_UnityEngine_CapsuleCollider_get_direction_Injected();
+
+		//System.Single UnityEngine.CapsuleCollider::get_height_Injected(System.IntPtr)
+		void Register_UnityEngine_CapsuleCollider_get_height_Injected();
+		Register_UnityEngine_CapsuleCollider_get_height_Injected();
+
+		//System.Single UnityEngine.CapsuleCollider::get_radius_Injected(System.IntPtr)
+		void Register_UnityEngine_CapsuleCollider_get_radius_Injected();
+		Register_UnityEngine_CapsuleCollider_get_radius_Injected();
+
+		//System.Void UnityEngine.CapsuleCollider::get_center_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_CapsuleCollider_get_center_Injected();
+		Register_UnityEngine_CapsuleCollider_get_center_Injected();
+
+		//System.Void UnityEngine.CapsuleCollider::set_center_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_CapsuleCollider_set_center_Injected();
+		Register_UnityEngine_CapsuleCollider_set_center_Injected();
+
+		//System.Void UnityEngine.CapsuleCollider::set_direction_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_CapsuleCollider_set_direction_Injected();
+		Register_UnityEngine_CapsuleCollider_set_direction_Injected();
+
+		//System.Void UnityEngine.CapsuleCollider::set_height_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_CapsuleCollider_set_height_Injected();
+		Register_UnityEngine_CapsuleCollider_set_height_Injected();
+
+		//System.Void UnityEngine.CapsuleCollider::set_radius_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_CapsuleCollider_set_radius_Injected();
+		Register_UnityEngine_CapsuleCollider_set_radius_Injected();
+
+	//End Registrations for type : UnityEngine.CapsuleCollider
+
 	//Start Registrations for type : UnityEngine.CharacterController
+
+		//System.Boolean UnityEngine.CharacterController::SimpleMove_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_CharacterController_SimpleMove_Injected();
+		Register_UnityEngine_CharacterController_SimpleMove_Injected();
+
+		//System.Boolean UnityEngine.CharacterController::get_detectCollisions_Injected(System.IntPtr)
+		void Register_UnityEngine_CharacterController_get_detectCollisions_Injected();
+		Register_UnityEngine_CharacterController_get_detectCollisions_Injected();
+
+		//System.Boolean UnityEngine.CharacterController::get_enableOverlapRecovery_Injected(System.IntPtr)
+		void Register_UnityEngine_CharacterController_get_enableOverlapRecovery_Injected();
+		Register_UnityEngine_CharacterController_get_enableOverlapRecovery_Injected();
 
 		//System.Boolean UnityEngine.CharacterController::get_isGrounded_Injected(System.IntPtr)
 		void Register_UnityEngine_CharacterController_get_isGrounded_Injected();
 		Register_UnityEngine_CharacterController_get_isGrounded_Injected();
 
+		//System.Boolean UnityEngine.CharacterController::get_isSupported_Injected(System.IntPtr)
+		void Register_UnityEngine_CharacterController_get_isSupported_Injected();
+		Register_UnityEngine_CharacterController_get_isSupported_Injected();
+
+		//System.Single UnityEngine.CharacterController::get_height_Injected(System.IntPtr)
+		void Register_UnityEngine_CharacterController_get_height_Injected();
+		Register_UnityEngine_CharacterController_get_height_Injected();
+
+		//System.Single UnityEngine.CharacterController::get_minMoveDistance_Injected(System.IntPtr)
+		void Register_UnityEngine_CharacterController_get_minMoveDistance_Injected();
+		Register_UnityEngine_CharacterController_get_minMoveDistance_Injected();
+
+		//System.Single UnityEngine.CharacterController::get_radius_Injected(System.IntPtr)
+		void Register_UnityEngine_CharacterController_get_radius_Injected();
+		Register_UnityEngine_CharacterController_get_radius_Injected();
+
+		//System.Single UnityEngine.CharacterController::get_skinWidth_Injected(System.IntPtr)
+		void Register_UnityEngine_CharacterController_get_skinWidth_Injected();
+		Register_UnityEngine_CharacterController_get_skinWidth_Injected();
+
+		//System.Single UnityEngine.CharacterController::get_slopeLimit_Injected(System.IntPtr)
+		void Register_UnityEngine_CharacterController_get_slopeLimit_Injected();
+		Register_UnityEngine_CharacterController_get_slopeLimit_Injected();
+
+		//System.Single UnityEngine.CharacterController::get_stepOffset_Injected(System.IntPtr)
+		void Register_UnityEngine_CharacterController_get_stepOffset_Injected();
+		Register_UnityEngine_CharacterController_get_stepOffset_Injected();
+
+		//System.Void UnityEngine.CharacterController::get_center_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_CharacterController_get_center_Injected();
+		Register_UnityEngine_CharacterController_get_center_Injected();
+
+		//System.Void UnityEngine.CharacterController::get_velocity_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_CharacterController_get_velocity_Injected();
+		Register_UnityEngine_CharacterController_get_velocity_Injected();
+
+		//System.Void UnityEngine.CharacterController::set_center_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_CharacterController_set_center_Injected();
+		Register_UnityEngine_CharacterController_set_center_Injected();
+
+		//System.Void UnityEngine.CharacterController::set_detectCollisions_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_CharacterController_set_detectCollisions_Injected();
+		Register_UnityEngine_CharacterController_set_detectCollisions_Injected();
+
+		//System.Void UnityEngine.CharacterController::set_enableOverlapRecovery_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_CharacterController_set_enableOverlapRecovery_Injected();
+		Register_UnityEngine_CharacterController_set_enableOverlapRecovery_Injected();
+
+		//System.Void UnityEngine.CharacterController::set_height_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_CharacterController_set_height_Injected();
+		Register_UnityEngine_CharacterController_set_height_Injected();
+
+		//System.Void UnityEngine.CharacterController::set_minMoveDistance_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_CharacterController_set_minMoveDistance_Injected();
+		Register_UnityEngine_CharacterController_set_minMoveDistance_Injected();
+
+		//System.Void UnityEngine.CharacterController::set_radius_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_CharacterController_set_radius_Injected();
+		Register_UnityEngine_CharacterController_set_radius_Injected();
+
+		//System.Void UnityEngine.CharacterController::set_skinWidth_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_CharacterController_set_skinWidth_Injected();
+		Register_UnityEngine_CharacterController_set_skinWidth_Injected();
+
+		//System.Void UnityEngine.CharacterController::set_slopeLimit_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_CharacterController_set_slopeLimit_Injected();
+		Register_UnityEngine_CharacterController_set_slopeLimit_Injected();
+
+		//System.Void UnityEngine.CharacterController::set_stepOffset_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_CharacterController_set_stepOffset_Injected();
+		Register_UnityEngine_CharacterController_set_stepOffset_Injected();
+
 		//UnityEngine.CollisionFlags UnityEngine.CharacterController::Move_Injected(System.IntPtr,UnityEngine.Vector3&)
 		void Register_UnityEngine_CharacterController_Move_Injected();
 		Register_UnityEngine_CharacterController_Move_Injected();
 
+		//UnityEngine.CollisionFlags UnityEngine.CharacterController::get_collisionFlags_Injected(System.IntPtr)
+		void Register_UnityEngine_CharacterController_get_collisionFlags_Injected();
+		Register_UnityEngine_CharacterController_get_collisionFlags_Injected();
+
 	//End Registrations for type : UnityEngine.CharacterController
+
+	//Start Registrations for type : UnityEngine.CharacterJoint
+
+		//System.Boolean UnityEngine.CharacterJoint::get_enableProjection_Injected(System.IntPtr)
+		void Register_UnityEngine_CharacterJoint_get_enableProjection_Injected();
+		Register_UnityEngine_CharacterJoint_get_enableProjection_Injected();
+
+		//System.Single UnityEngine.CharacterJoint::get_projectionAngle_Injected(System.IntPtr)
+		void Register_UnityEngine_CharacterJoint_get_projectionAngle_Injected();
+		Register_UnityEngine_CharacterJoint_get_projectionAngle_Injected();
+
+		//System.Single UnityEngine.CharacterJoint::get_projectionDistance_Injected(System.IntPtr)
+		void Register_UnityEngine_CharacterJoint_get_projectionDistance_Injected();
+		Register_UnityEngine_CharacterJoint_get_projectionDistance_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::get_highTwistLimit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_get_highTwistLimit_Injected();
+		Register_UnityEngine_CharacterJoint_get_highTwistLimit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::get_lowTwistLimit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_get_lowTwistLimit_Injected();
+		Register_UnityEngine_CharacterJoint_get_lowTwistLimit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::get_swing1Limit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_get_swing1Limit_Injected();
+		Register_UnityEngine_CharacterJoint_get_swing1Limit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::get_swing2Limit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_get_swing2Limit_Injected();
+		Register_UnityEngine_CharacterJoint_get_swing2Limit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::get_swingAxis_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_CharacterJoint_get_swingAxis_Injected();
+		Register_UnityEngine_CharacterJoint_get_swingAxis_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::get_swingLimitSpring_Injected(System.IntPtr,UnityEngine.SoftJointLimitSpring&)
+		void Register_UnityEngine_CharacterJoint_get_swingLimitSpring_Injected();
+		Register_UnityEngine_CharacterJoint_get_swingLimitSpring_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::get_twistLimitSpring_Injected(System.IntPtr,UnityEngine.SoftJointLimitSpring&)
+		void Register_UnityEngine_CharacterJoint_get_twistLimitSpring_Injected();
+		Register_UnityEngine_CharacterJoint_get_twistLimitSpring_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_enableProjection_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_CharacterJoint_set_enableProjection_Injected();
+		Register_UnityEngine_CharacterJoint_set_enableProjection_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_highTwistLimit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_set_highTwistLimit_Injected();
+		Register_UnityEngine_CharacterJoint_set_highTwistLimit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_lowTwistLimit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_set_lowTwistLimit_Injected();
+		Register_UnityEngine_CharacterJoint_set_lowTwistLimit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_projectionAngle_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_CharacterJoint_set_projectionAngle_Injected();
+		Register_UnityEngine_CharacterJoint_set_projectionAngle_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_projectionDistance_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_CharacterJoint_set_projectionDistance_Injected();
+		Register_UnityEngine_CharacterJoint_set_projectionDistance_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_swing1Limit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_set_swing1Limit_Injected();
+		Register_UnityEngine_CharacterJoint_set_swing1Limit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_swing2Limit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_CharacterJoint_set_swing2Limit_Injected();
+		Register_UnityEngine_CharacterJoint_set_swing2Limit_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_swingAxis_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_CharacterJoint_set_swingAxis_Injected();
+		Register_UnityEngine_CharacterJoint_set_swingAxis_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_swingLimitSpring_Injected(System.IntPtr,UnityEngine.SoftJointLimitSpring&)
+		void Register_UnityEngine_CharacterJoint_set_swingLimitSpring_Injected();
+		Register_UnityEngine_CharacterJoint_set_swingLimitSpring_Injected();
+
+		//System.Void UnityEngine.CharacterJoint::set_twistLimitSpring_Injected(System.IntPtr,UnityEngine.SoftJointLimitSpring&)
+		void Register_UnityEngine_CharacterJoint_set_twistLimitSpring_Injected();
+		Register_UnityEngine_CharacterJoint_set_twistLimitSpring_Injected();
+
+	//End Registrations for type : UnityEngine.CharacterJoint
+
+	//Start Registrations for type : UnityEngine.ClosestPointCommand
+
+		//System.Void UnityEngine.ClosestPointCommand::ScheduleClosestPointCommandBatch_Injected(Unity.Jobs.LowLevel.Unsafe.JobsUtility/JobScheduleParameters&,System.Void*,System.Int32,System.Void*,System.Int32,System.Int32,Unity.Jobs.JobHandle&)
+		void Register_UnityEngine_ClosestPointCommand_ScheduleClosestPointCommandBatch_Injected();
+		Register_UnityEngine_ClosestPointCommand_ScheduleClosestPointCommandBatch_Injected();
+
+	//End Registrations for type : UnityEngine.ClosestPointCommand
 
 	//Start Registrations for type : UnityEngine.Collider
 
@@ -1742,13 +2514,49 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Collider_get_enabled_Injected();
 		Register_UnityEngine_Collider_get_enabled_Injected();
 
+		//System.Boolean UnityEngine.Collider::get_hasModifiableContacts_Injected(System.IntPtr)
+		void Register_UnityEngine_Collider_get_hasModifiableContacts_Injected();
+		Register_UnityEngine_Collider_get_hasModifiableContacts_Injected();
+
+		//System.Boolean UnityEngine.Collider::get_isTrigger_Injected(System.IntPtr)
+		void Register_UnityEngine_Collider_get_isTrigger_Injected();
+		Register_UnityEngine_Collider_get_isTrigger_Injected();
+
+		//System.Boolean UnityEngine.Collider::get_providesContacts_Injected(System.IntPtr)
+		void Register_UnityEngine_Collider_get_providesContacts_Injected();
+		Register_UnityEngine_Collider_get_providesContacts_Injected();
+
+		//System.Int32 UnityEngine.Collider::get_layerOverridePriority_Injected(System.IntPtr)
+		void Register_UnityEngine_Collider_get_layerOverridePriority_Injected();
+		Register_UnityEngine_Collider_get_layerOverridePriority_Injected();
+
+		//System.IntPtr UnityEngine.Collider::get_attachedArticulationBody_Injected(System.IntPtr)
+		void Register_UnityEngine_Collider_get_attachedArticulationBody_Injected();
+		Register_UnityEngine_Collider_get_attachedArticulationBody_Injected();
+
 		//System.IntPtr UnityEngine.Collider::get_attachedRigidbody_Injected(System.IntPtr)
 		void Register_UnityEngine_Collider_get_attachedRigidbody_Injected();
 		Register_UnityEngine_Collider_get_attachedRigidbody_Injected();
 
+		//System.IntPtr UnityEngine.Collider::get_material_Injected(System.IntPtr)
+		void Register_UnityEngine_Collider_get_material_Injected();
+		Register_UnityEngine_Collider_get_material_Injected();
+
+		//System.IntPtr UnityEngine.Collider::get_sharedMaterial_Injected(System.IntPtr)
+		void Register_UnityEngine_Collider_get_sharedMaterial_Injected();
+		Register_UnityEngine_Collider_get_sharedMaterial_Injected();
+
+		//System.Single UnityEngine.Collider::get_contactOffset_Injected(System.IntPtr)
+		void Register_UnityEngine_Collider_get_contactOffset_Injected();
+		Register_UnityEngine_Collider_get_contactOffset_Injected();
+
 		//System.Void UnityEngine.Collider::ClosestPoint_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Vector3&)
 		void Register_UnityEngine_Collider_ClosestPoint_Injected();
 		Register_UnityEngine_Collider_ClosestPoint_Injected();
+
+		//System.Void UnityEngine.Collider::Internal_ClosestPointOnBounds_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Vector3&,System.Single&)
+		void Register_UnityEngine_Collider_Internal_ClosestPointOnBounds_Injected();
+		Register_UnityEngine_Collider_Internal_ClosestPointOnBounds_Injected();
 
 		//System.Void UnityEngine.Collider::Raycast_Injected(System.IntPtr,UnityEngine.Ray&,System.Single,System.Boolean&,UnityEngine.RaycastHit&)
 		void Register_UnityEngine_Collider_Raycast_Injected();
@@ -1758,13 +2566,53 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Collider_get_bounds_Injected();
 		Register_UnityEngine_Collider_get_bounds_Injected();
 
+		//System.Void UnityEngine.Collider::get_excludeLayers_Injected(System.IntPtr,UnityEngine.LayerMask&)
+		void Register_UnityEngine_Collider_get_excludeLayers_Injected();
+		Register_UnityEngine_Collider_get_excludeLayers_Injected();
+
+		//System.Void UnityEngine.Collider::get_includeLayers_Injected(System.IntPtr,UnityEngine.LayerMask&)
+		void Register_UnityEngine_Collider_get_includeLayers_Injected();
+		Register_UnityEngine_Collider_get_includeLayers_Injected();
+
+		//System.Void UnityEngine.Collider::set_contactOffset_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Collider_set_contactOffset_Injected();
+		Register_UnityEngine_Collider_set_contactOffset_Injected();
+
 		//System.Void UnityEngine.Collider::set_enabled_Injected(System.IntPtr,System.Boolean)
 		void Register_UnityEngine_Collider_set_enabled_Injected();
 		Register_UnityEngine_Collider_set_enabled_Injected();
 
+		//System.Void UnityEngine.Collider::set_excludeLayers_Injected(System.IntPtr,UnityEngine.LayerMask&)
+		void Register_UnityEngine_Collider_set_excludeLayers_Injected();
+		Register_UnityEngine_Collider_set_excludeLayers_Injected();
+
+		//System.Void UnityEngine.Collider::set_hasModifiableContacts_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Collider_set_hasModifiableContacts_Injected();
+		Register_UnityEngine_Collider_set_hasModifiableContacts_Injected();
+
+		//System.Void UnityEngine.Collider::set_includeLayers_Injected(System.IntPtr,UnityEngine.LayerMask&)
+		void Register_UnityEngine_Collider_set_includeLayers_Injected();
+		Register_UnityEngine_Collider_set_includeLayers_Injected();
+
 		//System.Void UnityEngine.Collider::set_isTrigger_Injected(System.IntPtr,System.Boolean)
 		void Register_UnityEngine_Collider_set_isTrigger_Injected();
 		Register_UnityEngine_Collider_set_isTrigger_Injected();
+
+		//System.Void UnityEngine.Collider::set_layerOverridePriority_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_Collider_set_layerOverridePriority_Injected();
+		Register_UnityEngine_Collider_set_layerOverridePriority_Injected();
+
+		//System.Void UnityEngine.Collider::set_material_Injected(System.IntPtr,System.IntPtr)
+		void Register_UnityEngine_Collider_set_material_Injected();
+		Register_UnityEngine_Collider_set_material_Injected();
+
+		//System.Void UnityEngine.Collider::set_providesContacts_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Collider_set_providesContacts_Injected();
+		Register_UnityEngine_Collider_set_providesContacts_Injected();
+
+		//System.Void UnityEngine.Collider::set_sharedMaterial_Injected(System.IntPtr,System.IntPtr)
+		void Register_UnityEngine_Collider_set_sharedMaterial_Injected();
+		Register_UnityEngine_Collider_set_sharedMaterial_Injected();
 
 	//End Registrations for type : UnityEngine.Collider
 
@@ -1947,6 +2795,294 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_ComputeShader_get_keywordSpace_Injected();
 
 	//End Registrations for type : UnityEngine.ComputeShader
+
+	//Start Registrations for type : UnityEngine.ConfigurableJoint
+
+		//System.Boolean UnityEngine.ConfigurableJoint::get_configuredInWorldSpace_Injected(System.IntPtr)
+		void Register_UnityEngine_ConfigurableJoint_get_configuredInWorldSpace_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_configuredInWorldSpace_Injected();
+
+		//System.Boolean UnityEngine.ConfigurableJoint::get_swapBodies_Injected(System.IntPtr)
+		void Register_UnityEngine_ConfigurableJoint_get_swapBodies_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_swapBodies_Injected();
+
+		//System.Single UnityEngine.ConfigurableJoint::get_projectionAngle_Injected(System.IntPtr)
+		void Register_UnityEngine_ConfigurableJoint_get_projectionAngle_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_projectionAngle_Injected();
+
+		//System.Single UnityEngine.ConfigurableJoint::get_projectionDistance_Injected(System.IntPtr)
+		void Register_UnityEngine_ConfigurableJoint_get_projectionDistance_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_projectionDistance_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_angularXDrive_Injected(System.IntPtr,UnityEngine.JointDrive&)
+		void Register_UnityEngine_ConfigurableJoint_get_angularXDrive_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_angularXDrive_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_angularXLimitSpring_Injected(System.IntPtr,UnityEngine.SoftJointLimitSpring&)
+		void Register_UnityEngine_ConfigurableJoint_get_angularXLimitSpring_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_angularXLimitSpring_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_angularYLimit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_ConfigurableJoint_get_angularYLimit_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_angularYLimit_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_angularYZDrive_Injected(System.IntPtr,UnityEngine.JointDrive&)
+		void Register_UnityEngine_ConfigurableJoint_get_angularYZDrive_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_angularYZDrive_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_angularYZLimitSpring_Injected(System.IntPtr,UnityEngine.SoftJointLimitSpring&)
+		void Register_UnityEngine_ConfigurableJoint_get_angularYZLimitSpring_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_angularYZLimitSpring_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_angularZLimit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_ConfigurableJoint_get_angularZLimit_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_angularZLimit_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_highAngularXLimit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_ConfigurableJoint_get_highAngularXLimit_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_highAngularXLimit_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_linearLimitSpring_Injected(System.IntPtr,UnityEngine.SoftJointLimitSpring&)
+		void Register_UnityEngine_ConfigurableJoint_get_linearLimitSpring_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_linearLimitSpring_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_linearLimit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_ConfigurableJoint_get_linearLimit_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_linearLimit_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_lowAngularXLimit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_ConfigurableJoint_get_lowAngularXLimit_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_lowAngularXLimit_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_secondaryAxis_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConfigurableJoint_get_secondaryAxis_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_secondaryAxis_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_slerpDrive_Injected(System.IntPtr,UnityEngine.JointDrive&)
+		void Register_UnityEngine_ConfigurableJoint_get_slerpDrive_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_slerpDrive_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_targetAngularVelocity_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConfigurableJoint_get_targetAngularVelocity_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_targetAngularVelocity_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_targetPosition_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConfigurableJoint_get_targetPosition_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_targetPosition_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_targetRotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_ConfigurableJoint_get_targetRotation_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_targetRotation_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_targetVelocity_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConfigurableJoint_get_targetVelocity_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_targetVelocity_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_xDrive_Injected(System.IntPtr,UnityEngine.JointDrive&)
+		void Register_UnityEngine_ConfigurableJoint_get_xDrive_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_xDrive_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_yDrive_Injected(System.IntPtr,UnityEngine.JointDrive&)
+		void Register_UnityEngine_ConfigurableJoint_get_yDrive_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_yDrive_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::get_zDrive_Injected(System.IntPtr,UnityEngine.JointDrive&)
+		void Register_UnityEngine_ConfigurableJoint_get_zDrive_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_zDrive_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_angularXDrive_Injected(System.IntPtr,UnityEngine.JointDrive&)
+		void Register_UnityEngine_ConfigurableJoint_set_angularXDrive_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_angularXDrive_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_angularXLimitSpring_Injected(System.IntPtr,UnityEngine.SoftJointLimitSpring&)
+		void Register_UnityEngine_ConfigurableJoint_set_angularXLimitSpring_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_angularXLimitSpring_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_angularXMotion_Injected(System.IntPtr,UnityEngine.ConfigurableJointMotion)
+		void Register_UnityEngine_ConfigurableJoint_set_angularXMotion_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_angularXMotion_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_angularYLimit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_ConfigurableJoint_set_angularYLimit_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_angularYLimit_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_angularYMotion_Injected(System.IntPtr,UnityEngine.ConfigurableJointMotion)
+		void Register_UnityEngine_ConfigurableJoint_set_angularYMotion_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_angularYMotion_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_angularYZDrive_Injected(System.IntPtr,UnityEngine.JointDrive&)
+		void Register_UnityEngine_ConfigurableJoint_set_angularYZDrive_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_angularYZDrive_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_angularYZLimitSpring_Injected(System.IntPtr,UnityEngine.SoftJointLimitSpring&)
+		void Register_UnityEngine_ConfigurableJoint_set_angularYZLimitSpring_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_angularYZLimitSpring_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_angularZLimit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_ConfigurableJoint_set_angularZLimit_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_angularZLimit_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_angularZMotion_Injected(System.IntPtr,UnityEngine.ConfigurableJointMotion)
+		void Register_UnityEngine_ConfigurableJoint_set_angularZMotion_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_angularZMotion_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_configuredInWorldSpace_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_ConfigurableJoint_set_configuredInWorldSpace_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_configuredInWorldSpace_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_highAngularXLimit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_ConfigurableJoint_set_highAngularXLimit_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_highAngularXLimit_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_linearLimitSpring_Injected(System.IntPtr,UnityEngine.SoftJointLimitSpring&)
+		void Register_UnityEngine_ConfigurableJoint_set_linearLimitSpring_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_linearLimitSpring_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_linearLimit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_ConfigurableJoint_set_linearLimit_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_linearLimit_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_lowAngularXLimit_Injected(System.IntPtr,UnityEngine.SoftJointLimit&)
+		void Register_UnityEngine_ConfigurableJoint_set_lowAngularXLimit_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_lowAngularXLimit_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_projectionAngle_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_ConfigurableJoint_set_projectionAngle_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_projectionAngle_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_projectionDistance_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_ConfigurableJoint_set_projectionDistance_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_projectionDistance_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_projectionMode_Injected(System.IntPtr,UnityEngine.JointProjectionMode)
+		void Register_UnityEngine_ConfigurableJoint_set_projectionMode_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_projectionMode_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_rotationDriveMode_Injected(System.IntPtr,UnityEngine.RotationDriveMode)
+		void Register_UnityEngine_ConfigurableJoint_set_rotationDriveMode_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_rotationDriveMode_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_secondaryAxis_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConfigurableJoint_set_secondaryAxis_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_secondaryAxis_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_slerpDrive_Injected(System.IntPtr,UnityEngine.JointDrive&)
+		void Register_UnityEngine_ConfigurableJoint_set_slerpDrive_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_slerpDrive_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_swapBodies_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_ConfigurableJoint_set_swapBodies_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_swapBodies_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_targetAngularVelocity_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConfigurableJoint_set_targetAngularVelocity_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_targetAngularVelocity_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_targetPosition_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConfigurableJoint_set_targetPosition_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_targetPosition_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_targetRotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_ConfigurableJoint_set_targetRotation_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_targetRotation_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_targetVelocity_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConfigurableJoint_set_targetVelocity_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_targetVelocity_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_xDrive_Injected(System.IntPtr,UnityEngine.JointDrive&)
+		void Register_UnityEngine_ConfigurableJoint_set_xDrive_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_xDrive_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_xMotion_Injected(System.IntPtr,UnityEngine.ConfigurableJointMotion)
+		void Register_UnityEngine_ConfigurableJoint_set_xMotion_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_xMotion_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_yDrive_Injected(System.IntPtr,UnityEngine.JointDrive&)
+		void Register_UnityEngine_ConfigurableJoint_set_yDrive_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_yDrive_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_yMotion_Injected(System.IntPtr,UnityEngine.ConfigurableJointMotion)
+		void Register_UnityEngine_ConfigurableJoint_set_yMotion_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_yMotion_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_zDrive_Injected(System.IntPtr,UnityEngine.JointDrive&)
+		void Register_UnityEngine_ConfigurableJoint_set_zDrive_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_zDrive_Injected();
+
+		//System.Void UnityEngine.ConfigurableJoint::set_zMotion_Injected(System.IntPtr,UnityEngine.ConfigurableJointMotion)
+		void Register_UnityEngine_ConfigurableJoint_set_zMotion_Injected();
+		Register_UnityEngine_ConfigurableJoint_set_zMotion_Injected();
+
+		//UnityEngine.ConfigurableJointMotion UnityEngine.ConfigurableJoint::get_angularXMotion_Injected(System.IntPtr)
+		void Register_UnityEngine_ConfigurableJoint_get_angularXMotion_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_angularXMotion_Injected();
+
+		//UnityEngine.ConfigurableJointMotion UnityEngine.ConfigurableJoint::get_angularYMotion_Injected(System.IntPtr)
+		void Register_UnityEngine_ConfigurableJoint_get_angularYMotion_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_angularYMotion_Injected();
+
+		//UnityEngine.ConfigurableJointMotion UnityEngine.ConfigurableJoint::get_angularZMotion_Injected(System.IntPtr)
+		void Register_UnityEngine_ConfigurableJoint_get_angularZMotion_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_angularZMotion_Injected();
+
+		//UnityEngine.ConfigurableJointMotion UnityEngine.ConfigurableJoint::get_xMotion_Injected(System.IntPtr)
+		void Register_UnityEngine_ConfigurableJoint_get_xMotion_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_xMotion_Injected();
+
+		//UnityEngine.ConfigurableJointMotion UnityEngine.ConfigurableJoint::get_yMotion_Injected(System.IntPtr)
+		void Register_UnityEngine_ConfigurableJoint_get_yMotion_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_yMotion_Injected();
+
+		//UnityEngine.ConfigurableJointMotion UnityEngine.ConfigurableJoint::get_zMotion_Injected(System.IntPtr)
+		void Register_UnityEngine_ConfigurableJoint_get_zMotion_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_zMotion_Injected();
+
+		//UnityEngine.JointProjectionMode UnityEngine.ConfigurableJoint::get_projectionMode_Injected(System.IntPtr)
+		void Register_UnityEngine_ConfigurableJoint_get_projectionMode_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_projectionMode_Injected();
+
+		//UnityEngine.RotationDriveMode UnityEngine.ConfigurableJoint::get_rotationDriveMode_Injected(System.IntPtr)
+		void Register_UnityEngine_ConfigurableJoint_get_rotationDriveMode_Injected();
+		Register_UnityEngine_ConfigurableJoint_get_rotationDriveMode_Injected();
+
+	//End Registrations for type : UnityEngine.ConfigurableJoint
+
+	//Start Registrations for type : UnityEngine.ConstantForce
+
+		//System.Void UnityEngine.ConstantForce::get_force_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConstantForce_get_force_Injected();
+		Register_UnityEngine_ConstantForce_get_force_Injected();
+
+		//System.Void UnityEngine.ConstantForce::get_relativeForce_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConstantForce_get_relativeForce_Injected();
+		Register_UnityEngine_ConstantForce_get_relativeForce_Injected();
+
+		//System.Void UnityEngine.ConstantForce::get_relativeTorque_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConstantForce_get_relativeTorque_Injected();
+		Register_UnityEngine_ConstantForce_get_relativeTorque_Injected();
+
+		//System.Void UnityEngine.ConstantForce::get_torque_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConstantForce_get_torque_Injected();
+		Register_UnityEngine_ConstantForce_get_torque_Injected();
+
+		//System.Void UnityEngine.ConstantForce::set_force_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConstantForce_set_force_Injected();
+		Register_UnityEngine_ConstantForce_set_force_Injected();
+
+		//System.Void UnityEngine.ConstantForce::set_relativeForce_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConstantForce_set_relativeForce_Injected();
+		Register_UnityEngine_ConstantForce_set_relativeForce_Injected();
+
+		//System.Void UnityEngine.ConstantForce::set_relativeTorque_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConstantForce_set_relativeTorque_Injected();
+		Register_UnityEngine_ConstantForce_set_relativeTorque_Injected();
+
+		//System.Void UnityEngine.ConstantForce::set_torque_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ConstantForce_set_torque_Injected();
+		Register_UnityEngine_ConstantForce_set_torque_Injected();
+
+	//End Registrations for type : UnityEngine.ConstantForce
 
 	//Start Registrations for type : UnityEngine.ContactFilter2D
 
@@ -3248,6 +4384,82 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.HDROutputSettings
 
+	//Start Registrations for type : UnityEngine.HingeJoint
+
+		//System.Boolean UnityEngine.HingeJoint::get_extendedLimits_Injected(System.IntPtr)
+		void Register_UnityEngine_HingeJoint_get_extendedLimits_Injected();
+		Register_UnityEngine_HingeJoint_get_extendedLimits_Injected();
+
+		//System.Boolean UnityEngine.HingeJoint::get_useAcceleration_Injected(System.IntPtr)
+		void Register_UnityEngine_HingeJoint_get_useAcceleration_Injected();
+		Register_UnityEngine_HingeJoint_get_useAcceleration_Injected();
+
+		//System.Boolean UnityEngine.HingeJoint::get_useLimits_Injected(System.IntPtr)
+		void Register_UnityEngine_HingeJoint_get_useLimits_Injected();
+		Register_UnityEngine_HingeJoint_get_useLimits_Injected();
+
+		//System.Boolean UnityEngine.HingeJoint::get_useMotor_Injected(System.IntPtr)
+		void Register_UnityEngine_HingeJoint_get_useMotor_Injected();
+		Register_UnityEngine_HingeJoint_get_useMotor_Injected();
+
+		//System.Boolean UnityEngine.HingeJoint::get_useSpring_Injected(System.IntPtr)
+		void Register_UnityEngine_HingeJoint_get_useSpring_Injected();
+		Register_UnityEngine_HingeJoint_get_useSpring_Injected();
+
+		//System.Single UnityEngine.HingeJoint::get_angle_Injected(System.IntPtr)
+		void Register_UnityEngine_HingeJoint_get_angle_Injected();
+		Register_UnityEngine_HingeJoint_get_angle_Injected();
+
+		//System.Single UnityEngine.HingeJoint::get_velocity_Injected(System.IntPtr)
+		void Register_UnityEngine_HingeJoint_get_velocity_Injected();
+		Register_UnityEngine_HingeJoint_get_velocity_Injected();
+
+		//System.Void UnityEngine.HingeJoint::get_limits_Injected(System.IntPtr,UnityEngine.JointLimits&)
+		void Register_UnityEngine_HingeJoint_get_limits_Injected();
+		Register_UnityEngine_HingeJoint_get_limits_Injected();
+
+		//System.Void UnityEngine.HingeJoint::get_motor_Injected(System.IntPtr,UnityEngine.JointMotor&)
+		void Register_UnityEngine_HingeJoint_get_motor_Injected();
+		Register_UnityEngine_HingeJoint_get_motor_Injected();
+
+		//System.Void UnityEngine.HingeJoint::get_spring_Injected(System.IntPtr,UnityEngine.JointSpring&)
+		void Register_UnityEngine_HingeJoint_get_spring_Injected();
+		Register_UnityEngine_HingeJoint_get_spring_Injected();
+
+		//System.Void UnityEngine.HingeJoint::set_extendedLimits_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_HingeJoint_set_extendedLimits_Injected();
+		Register_UnityEngine_HingeJoint_set_extendedLimits_Injected();
+
+		//System.Void UnityEngine.HingeJoint::set_limits_Injected(System.IntPtr,UnityEngine.JointLimits&)
+		void Register_UnityEngine_HingeJoint_set_limits_Injected();
+		Register_UnityEngine_HingeJoint_set_limits_Injected();
+
+		//System.Void UnityEngine.HingeJoint::set_motor_Injected(System.IntPtr,UnityEngine.JointMotor&)
+		void Register_UnityEngine_HingeJoint_set_motor_Injected();
+		Register_UnityEngine_HingeJoint_set_motor_Injected();
+
+		//System.Void UnityEngine.HingeJoint::set_spring_Injected(System.IntPtr,UnityEngine.JointSpring&)
+		void Register_UnityEngine_HingeJoint_set_spring_Injected();
+		Register_UnityEngine_HingeJoint_set_spring_Injected();
+
+		//System.Void UnityEngine.HingeJoint::set_useAcceleration_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_HingeJoint_set_useAcceleration_Injected();
+		Register_UnityEngine_HingeJoint_set_useAcceleration_Injected();
+
+		//System.Void UnityEngine.HingeJoint::set_useLimits_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_HingeJoint_set_useLimits_Injected();
+		Register_UnityEngine_HingeJoint_set_useLimits_Injected();
+
+		//System.Void UnityEngine.HingeJoint::set_useMotor_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_HingeJoint_set_useMotor_Injected();
+		Register_UnityEngine_HingeJoint_set_useMotor_Injected();
+
+		//System.Void UnityEngine.HingeJoint::set_useSpring_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_HingeJoint_set_useSpring_Injected();
+		Register_UnityEngine_HingeJoint_set_useSpring_Injected();
+
+	//End Registrations for type : UnityEngine.HingeJoint
+
 	//Start Registrations for type : UnityEngine.ImageConversion
 
 		//System.Void UnityEngine.ImageConversion::EncodeToJPG_Injected(System.IntPtr,System.Int32,UnityEngine.Bindings.BlittableArrayWrapper&)
@@ -3460,6 +4672,110 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.Jobs.TransformAccessArray
 
+	//Start Registrations for type : UnityEngine.Joint
+
+		//System.Boolean UnityEngine.Joint::get_autoConfigureConnectedAnchor_Injected(System.IntPtr)
+		void Register_UnityEngine_Joint_get_autoConfigureConnectedAnchor_Injected();
+		Register_UnityEngine_Joint_get_autoConfigureConnectedAnchor_Injected();
+
+		//System.Boolean UnityEngine.Joint::get_enableCollision_Injected(System.IntPtr)
+		void Register_UnityEngine_Joint_get_enableCollision_Injected();
+		Register_UnityEngine_Joint_get_enableCollision_Injected();
+
+		//System.Boolean UnityEngine.Joint::get_enablePreprocessing_Injected(System.IntPtr)
+		void Register_UnityEngine_Joint_get_enablePreprocessing_Injected();
+		Register_UnityEngine_Joint_get_enablePreprocessing_Injected();
+
+		//System.IntPtr UnityEngine.Joint::get_connectedArticulationBody_Injected(System.IntPtr)
+		void Register_UnityEngine_Joint_get_connectedArticulationBody_Injected();
+		Register_UnityEngine_Joint_get_connectedArticulationBody_Injected();
+
+		//System.IntPtr UnityEngine.Joint::get_connectedBody_Injected(System.IntPtr)
+		void Register_UnityEngine_Joint_get_connectedBody_Injected();
+		Register_UnityEngine_Joint_get_connectedBody_Injected();
+
+		//System.Single UnityEngine.Joint::get_breakForce_Injected(System.IntPtr)
+		void Register_UnityEngine_Joint_get_breakForce_Injected();
+		Register_UnityEngine_Joint_get_breakForce_Injected();
+
+		//System.Single UnityEngine.Joint::get_breakTorque_Injected(System.IntPtr)
+		void Register_UnityEngine_Joint_get_breakTorque_Injected();
+		Register_UnityEngine_Joint_get_breakTorque_Injected();
+
+		//System.Single UnityEngine.Joint::get_connectedMassScale_Injected(System.IntPtr)
+		void Register_UnityEngine_Joint_get_connectedMassScale_Injected();
+		Register_UnityEngine_Joint_get_connectedMassScale_Injected();
+
+		//System.Single UnityEngine.Joint::get_massScale_Injected(System.IntPtr)
+		void Register_UnityEngine_Joint_get_massScale_Injected();
+		Register_UnityEngine_Joint_get_massScale_Injected();
+
+		//System.Void UnityEngine.Joint::GetCurrentForces_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Vector3&)
+		void Register_UnityEngine_Joint_GetCurrentForces_Injected();
+		Register_UnityEngine_Joint_GetCurrentForces_Injected();
+
+		//System.Void UnityEngine.Joint::get_anchor_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Joint_get_anchor_Injected();
+		Register_UnityEngine_Joint_get_anchor_Injected();
+
+		//System.Void UnityEngine.Joint::get_axis_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Joint_get_axis_Injected();
+		Register_UnityEngine_Joint_get_axis_Injected();
+
+		//System.Void UnityEngine.Joint::get_connectedAnchor_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Joint_get_connectedAnchor_Injected();
+		Register_UnityEngine_Joint_get_connectedAnchor_Injected();
+
+		//System.Void UnityEngine.Joint::set_anchor_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Joint_set_anchor_Injected();
+		Register_UnityEngine_Joint_set_anchor_Injected();
+
+		//System.Void UnityEngine.Joint::set_autoConfigureConnectedAnchor_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Joint_set_autoConfigureConnectedAnchor_Injected();
+		Register_UnityEngine_Joint_set_autoConfigureConnectedAnchor_Injected();
+
+		//System.Void UnityEngine.Joint::set_axis_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Joint_set_axis_Injected();
+		Register_UnityEngine_Joint_set_axis_Injected();
+
+		//System.Void UnityEngine.Joint::set_breakForce_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Joint_set_breakForce_Injected();
+		Register_UnityEngine_Joint_set_breakForce_Injected();
+
+		//System.Void UnityEngine.Joint::set_breakTorque_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Joint_set_breakTorque_Injected();
+		Register_UnityEngine_Joint_set_breakTorque_Injected();
+
+		//System.Void UnityEngine.Joint::set_connectedAnchor_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Joint_set_connectedAnchor_Injected();
+		Register_UnityEngine_Joint_set_connectedAnchor_Injected();
+
+		//System.Void UnityEngine.Joint::set_connectedArticulationBody_Injected(System.IntPtr,System.IntPtr)
+		void Register_UnityEngine_Joint_set_connectedArticulationBody_Injected();
+		Register_UnityEngine_Joint_set_connectedArticulationBody_Injected();
+
+		//System.Void UnityEngine.Joint::set_connectedBody_Injected(System.IntPtr,System.IntPtr)
+		void Register_UnityEngine_Joint_set_connectedBody_Injected();
+		Register_UnityEngine_Joint_set_connectedBody_Injected();
+
+		//System.Void UnityEngine.Joint::set_connectedMassScale_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Joint_set_connectedMassScale_Injected();
+		Register_UnityEngine_Joint_set_connectedMassScale_Injected();
+
+		//System.Void UnityEngine.Joint::set_enableCollision_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Joint_set_enableCollision_Injected();
+		Register_UnityEngine_Joint_set_enableCollision_Injected();
+
+		//System.Void UnityEngine.Joint::set_enablePreprocessing_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Joint_set_enablePreprocessing_Injected();
+		Register_UnityEngine_Joint_set_enablePreprocessing_Injected();
+
+		//System.Void UnityEngine.Joint::set_massScale_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Joint_set_massScale_Injected();
+		Register_UnityEngine_Joint_set_massScale_Injected();
+
+	//End Registrations for type : UnityEngine.Joint
+
 	//Start Registrations for type : UnityEngine.JsonUtility
 
 		//System.Object UnityEngine.JsonUtility::FromJsonInternal_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,System.Object,System.Type)
@@ -3639,6 +4955,22 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_LowLevel_PlayerLoop_GetCurrentPlayerLoopInternal();
 
 	//End Registrations for type : UnityEngine.LowLevel.PlayerLoop
+
+	//Start Registrations for type : UnityEngine.LowLevelPhysics.ImmediatePhysics
+
+		//System.Int32 UnityEngine.LowLevelPhysics.ImmediatePhysics::GenerateContacts_Native(System.Void*,System.Void*,System.Void*,System.Void*,System.Int32,System.Void*,System.Int32,System.Void*,System.Int32,System.Single)
+		void Register_UnityEngine_LowLevelPhysics_ImmediatePhysics_GenerateContacts_Native();
+		Register_UnityEngine_LowLevelPhysics_ImmediatePhysics_GenerateContacts_Native();
+
+	//End Registrations for type : UnityEngine.LowLevelPhysics.ImmediatePhysics
+
+	//Start Registrations for type : UnityEngine.LowLevelPhysics.PhysXGeometryHolderExtension
+
+		//System.Void UnityEngine.LowLevelPhysics.PhysXGeometryHolderExtension::GetGeometryHolder_Injected(System.IntPtr,UnityEngine.LowLevelPhysics.GeometryHolder&)
+		void Register_UnityEngine_LowLevelPhysics_PhysXGeometryHolderExtension_GetGeometryHolder_Injected();
+		Register_UnityEngine_LowLevelPhysics_PhysXGeometryHolderExtension_GetGeometryHolder_Injected();
+
+	//End Registrations for type : UnityEngine.LowLevelPhysics.PhysXGeometryHolderExtension
 
 	//Start Registrations for type : UnityEngine.LowLevelPhysics2D.PhysicsLowLevelScripting2D
 
@@ -4338,9 +5670,25 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_MeshCollider_get_convex_Injected();
 		Register_UnityEngine_MeshCollider_get_convex_Injected();
 
+		//System.IntPtr UnityEngine.MeshCollider::get_sharedMesh_Injected(System.IntPtr)
+		void Register_UnityEngine_MeshCollider_get_sharedMesh_Injected();
+		Register_UnityEngine_MeshCollider_get_sharedMesh_Injected();
+
+		//System.Void UnityEngine.MeshCollider::set_convex_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_MeshCollider_set_convex_Injected();
+		Register_UnityEngine_MeshCollider_set_convex_Injected();
+
+		//System.Void UnityEngine.MeshCollider::set_cookingOptions_Injected(System.IntPtr,UnityEngine.MeshColliderCookingOptions)
+		void Register_UnityEngine_MeshCollider_set_cookingOptions_Injected();
+		Register_UnityEngine_MeshCollider_set_cookingOptions_Injected();
+
 		//System.Void UnityEngine.MeshCollider::set_sharedMesh_Injected(System.IntPtr,System.IntPtr)
 		void Register_UnityEngine_MeshCollider_set_sharedMesh_Injected();
 		Register_UnityEngine_MeshCollider_set_sharedMesh_Injected();
+
+		//UnityEngine.MeshColliderCookingOptions UnityEngine.MeshCollider::get_cookingOptions_Injected(System.IntPtr)
+		void Register_UnityEngine_MeshCollider_get_cookingOptions_Injected();
+		Register_UnityEngine_MeshCollider_get_cookingOptions_Injected();
 
 	//End Registrations for type : UnityEngine.MeshCollider
 
@@ -4355,6 +5703,30 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_MeshFilter_set_sharedMesh_Injected();
 
 	//End Registrations for type : UnityEngine.MeshFilter
+
+	//Start Registrations for type : UnityEngine.ModifiableContactPair
+
+		//System.Int32 UnityEngine.ModifiableContactPair::ResolveActorToInstanceID(System.IntPtr)
+		void Register_UnityEngine_ModifiableContactPair_ResolveActorToInstanceID();
+		Register_UnityEngine_ModifiableContactPair_ResolveActorToInstanceID();
+
+		//System.Int32 UnityEngine.ModifiableContactPair::ResolveShapeToInstanceID(System.IntPtr)
+		void Register_UnityEngine_ModifiableContactPair_ResolveShapeToInstanceID();
+		Register_UnityEngine_ModifiableContactPair_ResolveShapeToInstanceID();
+
+		//System.UInt32 UnityEngine.ModifiableContactPair::TranslateTriangleIndex(System.IntPtr,System.UInt32)
+		void Register_UnityEngine_ModifiableContactPair_TranslateTriangleIndex();
+		Register_UnityEngine_ModifiableContactPair_TranslateTriangleIndex();
+
+		//System.Void UnityEngine.ModifiableContactPair::GetActorAngularVelocity_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ModifiableContactPair_GetActorAngularVelocity_Injected();
+		Register_UnityEngine_ModifiableContactPair_GetActorAngularVelocity_Injected();
+
+		//System.Void UnityEngine.ModifiableContactPair::GetActorLinearVelocity_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_ModifiableContactPair_GetActorLinearVelocity_Injected();
+		Register_UnityEngine_ModifiableContactPair_GetActorLinearVelocity_Injected();
+
+	//End Registrations for type : UnityEngine.ModifiableContactPair
 
 	//Start Registrations for type : UnityEngine.MonoBehaviour
 
@@ -4472,7 +5844,19 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.Networking.DownloadHandlerBuffer
 
+	//Start Registrations for type : UnityEngine.Networking.DownloadHandlerFile
+
+		//System.IntPtr UnityEngine.Networking.DownloadHandlerFile::Create_Injected(UnityEngine.Networking.DownloadHandlerFile,UnityEngine.Bindings.ManagedSpanWrapper&,System.Boolean)
+		void Register_UnityEngine_Networking_DownloadHandlerFile_Create_Injected();
+		Register_UnityEngine_Networking_DownloadHandlerFile_Create_Injected();
+
+	//End Registrations for type : UnityEngine.Networking.DownloadHandlerFile
+
 	//Start Registrations for type : UnityEngine.Networking.UnityWebRequest
+
+		//System.Boolean UnityEngine.Networking.UnityWebRequest::IsExecuting_Injected(System.IntPtr)
+		void Register_UnityEngine_Networking_UnityWebRequest_IsExecuting_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_IsExecuting_Injected();
 
 		//System.Boolean UnityEngine.Networking.UnityWebRequest::get_isModifiable_Injected(System.IntPtr)
 		void Register_UnityEngine_Networking_UnityWebRequest_get_isModifiable_Injected();
@@ -4489,6 +5873,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.IntPtr UnityEngine.Networking.UnityWebRequest::Create()
 		void Register_UnityEngine_Networking_UnityWebRequest_Create();
 		Register_UnityEngine_Networking_UnityWebRequest_Create();
+
+		//System.Single UnityEngine.Networking.UnityWebRequest::GetDownloadProgress_Injected(System.IntPtr)
+		void Register_UnityEngine_Networking_UnityWebRequest_GetDownloadProgress_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_GetDownloadProgress_Injected();
 
 		//System.Void UnityEngine.Networking.UnityWebRequest::Abort_Injected(System.IntPtr)
 		void Register_UnityEngine_Networking_UnityWebRequest_Abort_Injected();
@@ -4676,19 +6064,95 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.ObjectGUIState
 
+	//Start Registrations for type : UnityEngine.OverlapBoxCommand
+
+		//System.Void UnityEngine.OverlapBoxCommand::ScheduleOverlapBoxBatch_Injected(Unity.Jobs.LowLevel.Unsafe.JobsUtility/JobScheduleParameters&,System.Void*,System.Int32,System.Void*,System.Int32,System.Int32,System.Int32,Unity.Jobs.JobHandle&)
+		void Register_UnityEngine_OverlapBoxCommand_ScheduleOverlapBoxBatch_Injected();
+		Register_UnityEngine_OverlapBoxCommand_ScheduleOverlapBoxBatch_Injected();
+
+	//End Registrations for type : UnityEngine.OverlapBoxCommand
+
+	//Start Registrations for type : UnityEngine.OverlapCapsuleCommand
+
+		//System.Void UnityEngine.OverlapCapsuleCommand::ScheduleOverlapCapsuleBatch_Injected(Unity.Jobs.LowLevel.Unsafe.JobsUtility/JobScheduleParameters&,System.Void*,System.Int32,System.Void*,System.Int32,System.Int32,System.Int32,Unity.Jobs.JobHandle&)
+		void Register_UnityEngine_OverlapCapsuleCommand_ScheduleOverlapCapsuleBatch_Injected();
+		Register_UnityEngine_OverlapCapsuleCommand_ScheduleOverlapCapsuleBatch_Injected();
+
+	//End Registrations for type : UnityEngine.OverlapCapsuleCommand
+
+	//Start Registrations for type : UnityEngine.OverlapSphereCommand
+
+		//System.Void UnityEngine.OverlapSphereCommand::ScheduleOverlapSphereBatch_Injected(Unity.Jobs.LowLevel.Unsafe.JobsUtility/JobScheduleParameters&,System.Void*,System.Int32,System.Void*,System.Int32,System.Int32,System.Int32,Unity.Jobs.JobHandle&)
+		void Register_UnityEngine_OverlapSphereCommand_ScheduleOverlapSphereBatch_Injected();
+		Register_UnityEngine_OverlapSphereCommand_ScheduleOverlapSphereBatch_Injected();
+
+	//End Registrations for type : UnityEngine.OverlapSphereCommand
+
 	//Start Registrations for type : UnityEngine.Physics
+
+		//System.Boolean UnityEngine.Physics::CheckBox_Internal_Injected(UnityEngine.PhysicsScene&,UnityEngine.Vector3&,UnityEngine.Vector3&,UnityEngine.Quaternion&,System.Int32,UnityEngine.QueryTriggerInteraction)
+		void Register_UnityEngine_Physics_CheckBox_Internal_Injected();
+		Register_UnityEngine_Physics_CheckBox_Internal_Injected();
+
+		//System.Boolean UnityEngine.Physics::CheckCapsule_Internal_Injected(UnityEngine.PhysicsScene&,UnityEngine.Vector3&,UnityEngine.Vector3&,System.Single,System.Int32,UnityEngine.QueryTriggerInteraction)
+		void Register_UnityEngine_Physics_CheckCapsule_Internal_Injected();
+		Register_UnityEngine_Physics_CheckCapsule_Internal_Injected();
+
+		//System.Boolean UnityEngine.Physics::CheckSphere_Internal_Injected(UnityEngine.PhysicsScene&,UnityEngine.Vector3&,System.Single,System.Int32,UnityEngine.QueryTriggerInteraction)
+		void Register_UnityEngine_Physics_CheckSphere_Internal_Injected();
+		Register_UnityEngine_Physics_CheckSphere_Internal_Injected();
+
+		//System.Boolean UnityEngine.Physics::ConnectPhysicsSDKVisualDebugger()
+		void Register_UnityEngine_Physics_ConnectPhysicsSDKVisualDebugger();
+		Register_UnityEngine_Physics_ConnectPhysicsSDKVisualDebugger();
+
+		//System.Boolean UnityEngine.Physics::GetIgnoreCollision_Injected(System.IntPtr,System.IntPtr)
+		void Register_UnityEngine_Physics_GetIgnoreCollision_Injected();
+		Register_UnityEngine_Physics_GetIgnoreCollision_Injected();
+
+		//System.Boolean UnityEngine.Physics::GetIgnoreLayerCollision(System.Int32,System.Int32)
+		void Register_UnityEngine_Physics_GetIgnoreLayerCollision();
+		Register_UnityEngine_Physics_GetIgnoreLayerCollision();
 
 		//System.Boolean UnityEngine.Physics::Query_ComputePenetration_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Quaternion&,System.IntPtr,UnityEngine.Vector3&,UnityEngine.Quaternion&,UnityEngine.Vector3&,System.Single&)
 		void Register_UnityEngine_Physics_Query_ComputePenetration_Injected();
 		Register_UnityEngine_Physics_Query_ComputePenetration_Injected();
 
+		//System.Boolean UnityEngine.Physics::get_autoSyncTransforms()
+		void Register_UnityEngine_Physics_get_autoSyncTransforms();
+		Register_UnityEngine_Physics_get_autoSyncTransforms();
+
+		//System.Boolean UnityEngine.Physics::get_improvedPatchFriction()
+		void Register_UnityEngine_Physics_get_improvedPatchFriction();
+		Register_UnityEngine_Physics_get_improvedPatchFriction();
+
+		//System.Boolean UnityEngine.Physics::get_interCollisionSettingsToggle()
+		void Register_UnityEngine_Physics_get_interCollisionSettingsToggle();
+		Register_UnityEngine_Physics_get_interCollisionSettingsToggle();
+
 		//System.Boolean UnityEngine.Physics::get_invokeCollisionCallbacks()
 		void Register_UnityEngine_Physics_get_invokeCollisionCallbacks();
 		Register_UnityEngine_Physics_get_invokeCollisionCallbacks();
 
+		//System.Boolean UnityEngine.Physics::get_queriesHitBackfaces()
+		void Register_UnityEngine_Physics_get_queriesHitBackfaces();
+		Register_UnityEngine_Physics_get_queriesHitBackfaces();
+
+		//System.Boolean UnityEngine.Physics::get_queriesHitTriggers()
+		void Register_UnityEngine_Physics_get_queriesHitTriggers();
+		Register_UnityEngine_Physics_get_queriesHitTriggers();
+
 		//System.Boolean UnityEngine.Physics::get_reuseCollisionCallbacks()
 		void Register_UnityEngine_Physics_get_reuseCollisionCallbacks();
 		Register_UnityEngine_Physics_get_reuseCollisionCallbacks();
+
+		//System.Int32 UnityEngine.Physics::get_defaultSolverIterations()
+		void Register_UnityEngine_Physics_get_defaultSolverIterations();
+		Register_UnityEngine_Physics_get_defaultSolverIterations();
+
+		//System.Int32 UnityEngine.Physics::get_defaultSolverVelocityIterations()
+		void Register_UnityEngine_Physics_get_defaultSolverVelocityIterations();
+		Register_UnityEngine_Physics_get_defaultSolverVelocityIterations();
 
 		//System.IntPtr UnityEngine.Physics::GetBodyByInstanceID_Injected(UnityEngine.EntityId&)
 		void Register_UnityEngine_Physics_GetBodyByInstanceID_Injected();
@@ -4698,6 +6162,66 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Physics_GetColliderByInstanceID_Injected();
 		Register_UnityEngine_Physics_GetColliderByInstanceID_Injected();
 
+		//System.Single UnityEngine.Physics::get_bounceThreshold()
+		void Register_UnityEngine_Physics_get_bounceThreshold();
+		Register_UnityEngine_Physics_get_bounceThreshold();
+
+		//System.Single UnityEngine.Physics::get_defaultContactOffset()
+		void Register_UnityEngine_Physics_get_defaultContactOffset();
+		Register_UnityEngine_Physics_get_defaultContactOffset();
+
+		//System.Single UnityEngine.Physics::get_defaultMaxAngularSpeed()
+		void Register_UnityEngine_Physics_get_defaultMaxAngularSpeed();
+		Register_UnityEngine_Physics_get_defaultMaxAngularSpeed();
+
+		//System.Single UnityEngine.Physics::get_defaultMaxDepenetrationVelocity()
+		void Register_UnityEngine_Physics_get_defaultMaxDepenetrationVelocity();
+		Register_UnityEngine_Physics_get_defaultMaxDepenetrationVelocity();
+
+		//System.Single UnityEngine.Physics::get_interCollisionDistance()
+		void Register_UnityEngine_Physics_get_interCollisionDistance();
+		Register_UnityEngine_Physics_get_interCollisionDistance();
+
+		//System.Single UnityEngine.Physics::get_interCollisionStiffness()
+		void Register_UnityEngine_Physics_get_interCollisionStiffness();
+		Register_UnityEngine_Physics_get_interCollisionStiffness();
+
+		//System.Single UnityEngine.Physics::get_sleepThreshold()
+		void Register_UnityEngine_Physics_get_sleepThreshold();
+		Register_UnityEngine_Physics_get_sleepThreshold();
+
+		//System.UInt32 UnityEngine.Physics::TranslateTriangleIndexFromID_Injected(UnityEngine.EntityId&,System.UInt32)
+		void Register_UnityEngine_Physics_TranslateTriangleIndexFromID_Injected();
+		Register_UnityEngine_Physics_TranslateTriangleIndexFromID_Injected();
+
+		//System.Void UnityEngine.Physics::BakeMesh_Injected(UnityEngine.EntityId&,System.Boolean,UnityEngine.MeshColliderCookingOptions)
+		void Register_UnityEngine_Physics_BakeMesh_Injected();
+		Register_UnityEngine_Physics_BakeMesh_Injected();
+
+		//System.Void UnityEngine.Physics::DisconnectPhysicsSDKVisualDebugger()
+		void Register_UnityEngine_Physics_DisconnectPhysicsSDKVisualDebugger();
+		Register_UnityEngine_Physics_DisconnectPhysicsSDKVisualDebugger();
+
+		//System.Void UnityEngine.Physics::GetCurrentIntegrationInfo(System.IntPtr&)
+		void Register_UnityEngine_Physics_GetCurrentIntegrationInfo();
+		Register_UnityEngine_Physics_GetCurrentIntegrationInfo();
+
+		//System.Void UnityEngine.Physics::GetIntegrationInfos(System.IntPtr&,System.UInt64&)
+		void Register_UnityEngine_Physics_GetIntegrationInfos();
+		Register_UnityEngine_Physics_GetIntegrationInfos();
+
+		//System.Void UnityEngine.Physics::IgnoreCollision_Injected(System.IntPtr,System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Physics_IgnoreCollision_Injected();
+		Register_UnityEngine_Physics_IgnoreCollision_Injected();
+
+		//System.Void UnityEngine.Physics::IgnoreLayerCollision(System.Int32,System.Int32,System.Boolean)
+		void Register_UnityEngine_Physics_IgnoreLayerCollision();
+		Register_UnityEngine_Physics_IgnoreLayerCollision();
+
+		//System.Void UnityEngine.Physics::Internal_BoxCastAll_Injected(UnityEngine.PhysicsScene&,UnityEngine.Vector3&,UnityEngine.Vector3&,UnityEngine.Vector3&,UnityEngine.Quaternion&,System.Single,System.Int32,UnityEngine.QueryTriggerInteraction,UnityEngine.Bindings.BlittableArrayWrapper&)
+		void Register_UnityEngine_Physics_Internal_BoxCastAll_Injected();
+		Register_UnityEngine_Physics_Internal_BoxCastAll_Injected();
+
 		//System.Void UnityEngine.Physics::Internal_RaycastAll_Injected(UnityEngine.PhysicsScene&,UnityEngine.Ray&,System.Single,System.Int32,UnityEngine.QueryTriggerInteraction,UnityEngine.Bindings.BlittableArrayWrapper&)
 		void Register_UnityEngine_Physics_Internal_RaycastAll_Injected();
 		Register_UnityEngine_Physics_Internal_RaycastAll_Injected();
@@ -4705,6 +6229,22 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.Physics::InterpolateBodies_Internal_Injected(UnityEngine.PhysicsScene&)
 		void Register_UnityEngine_Physics_InterpolateBodies_Internal_Injected();
 		Register_UnityEngine_Physics_InterpolateBodies_Internal_Injected();
+
+		//System.Void UnityEngine.Physics::Query_CapsuleCastAll_Injected(UnityEngine.PhysicsScene&,UnityEngine.Vector3&,UnityEngine.Vector3&,System.Single,UnityEngine.Vector3&,System.Single,System.Int32,UnityEngine.QueryTriggerInteraction,UnityEngine.Bindings.BlittableArrayWrapper&)
+		void Register_UnityEngine_Physics_Query_CapsuleCastAll_Injected();
+		Register_UnityEngine_Physics_Query_CapsuleCastAll_Injected();
+
+		//System.Void UnityEngine.Physics::Query_ClosestPoint_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Quaternion&,UnityEngine.Vector3&,UnityEngine.Vector3&)
+		void Register_UnityEngine_Physics_Query_ClosestPoint_Injected();
+		Register_UnityEngine_Physics_Query_ClosestPoint_Injected();
+
+		//System.Void UnityEngine.Physics::Query_SphereCastAll_Injected(UnityEngine.PhysicsScene&,UnityEngine.Vector3&,System.Single,UnityEngine.Vector3&,System.Single,System.Int32,UnityEngine.QueryTriggerInteraction,UnityEngine.Bindings.BlittableArrayWrapper&)
+		void Register_UnityEngine_Physics_Query_SphereCastAll_Injected();
+		Register_UnityEngine_Physics_Query_SphereCastAll_Injected();
+
+		//System.Void UnityEngine.Physics::RebuildBroadphaseRegions_Injected(UnityEngine.Bounds&,System.Int32)
+		void Register_UnityEngine_Physics_RebuildBroadphaseRegions_Injected();
+		Register_UnityEngine_Physics_RebuildBroadphaseRegions_Injected();
 
 		//System.Void UnityEngine.Physics::ResetInterpolationPoses_Internal_Injected(UnityEngine.PhysicsScene&)
 		void Register_UnityEngine_Physics_ResetInterpolationPoses_Internal_Injected();
@@ -4726,9 +6266,105 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Physics_Simulate_Internal_Injected();
 		Register_UnityEngine_Physics_Simulate_Internal_Injected();
 
+		//System.Void UnityEngine.Physics::SyncTransforms()
+		void Register_UnityEngine_Physics_SyncTransforms();
+		Register_UnityEngine_Physics_SyncTransforms();
+
+		//System.Void UnityEngine.Physics::get_clothGravity_Injected(UnityEngine.Vector3&)
+		void Register_UnityEngine_Physics_get_clothGravity_Injected();
+		Register_UnityEngine_Physics_get_clothGravity_Injected();
+
 		//System.Void UnityEngine.Physics::get_gravity_Injected(UnityEngine.Vector3&)
 		void Register_UnityEngine_Physics_get_gravity_Injected();
 		Register_UnityEngine_Physics_get_gravity_Injected();
+
+		//System.Void UnityEngine.Physics::set_autoSyncTransforms(System.Boolean)
+		void Register_UnityEngine_Physics_set_autoSyncTransforms();
+		Register_UnityEngine_Physics_set_autoSyncTransforms();
+
+		//System.Void UnityEngine.Physics::set_bounceThreshold(System.Single)
+		void Register_UnityEngine_Physics_set_bounceThreshold();
+		Register_UnityEngine_Physics_set_bounceThreshold();
+
+		//System.Void UnityEngine.Physics::set_clothGravity_Injected(UnityEngine.Vector3&)
+		void Register_UnityEngine_Physics_set_clothGravity_Injected();
+		Register_UnityEngine_Physics_set_clothGravity_Injected();
+
+		//System.Void UnityEngine.Physics::set_defaultContactOffset(System.Single)
+		void Register_UnityEngine_Physics_set_defaultContactOffset();
+		Register_UnityEngine_Physics_set_defaultContactOffset();
+
+		//System.Void UnityEngine.Physics::set_defaultMaxAngularSpeed(System.Single)
+		void Register_UnityEngine_Physics_set_defaultMaxAngularSpeed();
+		Register_UnityEngine_Physics_set_defaultMaxAngularSpeed();
+
+		//System.Void UnityEngine.Physics::set_defaultMaxDepenetrationVelocity(System.Single)
+		void Register_UnityEngine_Physics_set_defaultMaxDepenetrationVelocity();
+		Register_UnityEngine_Physics_set_defaultMaxDepenetrationVelocity();
+
+		//System.Void UnityEngine.Physics::set_defaultSolverIterations(System.Int32)
+		void Register_UnityEngine_Physics_set_defaultSolverIterations();
+		Register_UnityEngine_Physics_set_defaultSolverIterations();
+
+		//System.Void UnityEngine.Physics::set_defaultSolverVelocityIterations(System.Int32)
+		void Register_UnityEngine_Physics_set_defaultSolverVelocityIterations();
+		Register_UnityEngine_Physics_set_defaultSolverVelocityIterations();
+
+		//System.Void UnityEngine.Physics::set_gravity_Injected(UnityEngine.Vector3&)
+		void Register_UnityEngine_Physics_set_gravity_Injected();
+		Register_UnityEngine_Physics_set_gravity_Injected();
+
+		//System.Void UnityEngine.Physics::set_improvedPatchFriction(System.Boolean)
+		void Register_UnityEngine_Physics_set_improvedPatchFriction();
+		Register_UnityEngine_Physics_set_improvedPatchFriction();
+
+		//System.Void UnityEngine.Physics::set_interCollisionDistance(System.Single)
+		void Register_UnityEngine_Physics_set_interCollisionDistance();
+		Register_UnityEngine_Physics_set_interCollisionDistance();
+
+		//System.Void UnityEngine.Physics::set_interCollisionSettingsToggle(System.Boolean)
+		void Register_UnityEngine_Physics_set_interCollisionSettingsToggle();
+		Register_UnityEngine_Physics_set_interCollisionSettingsToggle();
+
+		//System.Void UnityEngine.Physics::set_interCollisionStiffness(System.Single)
+		void Register_UnityEngine_Physics_set_interCollisionStiffness();
+		Register_UnityEngine_Physics_set_interCollisionStiffness();
+
+		//System.Void UnityEngine.Physics::set_invokeCollisionCallbacks(System.Boolean)
+		void Register_UnityEngine_Physics_set_invokeCollisionCallbacks();
+		Register_UnityEngine_Physics_set_invokeCollisionCallbacks();
+
+		//System.Void UnityEngine.Physics::set_queriesHitBackfaces(System.Boolean)
+		void Register_UnityEngine_Physics_set_queriesHitBackfaces();
+		Register_UnityEngine_Physics_set_queriesHitBackfaces();
+
+		//System.Void UnityEngine.Physics::set_queriesHitTriggers(System.Boolean)
+		void Register_UnityEngine_Physics_set_queriesHitTriggers();
+		Register_UnityEngine_Physics_set_queriesHitTriggers();
+
+		//System.Void UnityEngine.Physics::set_reuseCollisionCallbacks(System.Boolean)
+		void Register_UnityEngine_Physics_set_reuseCollisionCallbacks();
+		Register_UnityEngine_Physics_set_reuseCollisionCallbacks();
+
+		//System.Void UnityEngine.Physics::set_simulationMode(UnityEngine.SimulationMode)
+		void Register_UnityEngine_Physics_set_simulationMode();
+		Register_UnityEngine_Physics_set_simulationMode();
+
+		//System.Void UnityEngine.Physics::set_sleepThreshold(System.Single)
+		void Register_UnityEngine_Physics_set_sleepThreshold();
+		Register_UnityEngine_Physics_set_sleepThreshold();
+
+		//UnityEngine.Collider[] UnityEngine.Physics::OverlapBox_Internal_Injected(UnityEngine.PhysicsScene&,UnityEngine.Vector3&,UnityEngine.Vector3&,UnityEngine.Quaternion&,System.Int32,UnityEngine.QueryTriggerInteraction)
+		void Register_UnityEngine_Physics_OverlapBox_Internal_Injected();
+		Register_UnityEngine_Physics_OverlapBox_Internal_Injected();
+
+		//UnityEngine.Collider[] UnityEngine.Physics::OverlapCapsule_Internal_Injected(UnityEngine.PhysicsScene&,UnityEngine.Vector3&,UnityEngine.Vector3&,System.Single,System.Int32,UnityEngine.QueryTriggerInteraction)
+		void Register_UnityEngine_Physics_OverlapCapsule_Internal_Injected();
+		Register_UnityEngine_Physics_OverlapCapsule_Internal_Injected();
+
+		//UnityEngine.Collider[] UnityEngine.Physics::OverlapSphere_Internal_Injected(UnityEngine.PhysicsScene&,UnityEngine.Vector3&,System.Single,System.Int32,UnityEngine.QueryTriggerInteraction)
+		void Register_UnityEngine_Physics_OverlapSphere_Internal_Injected();
+		Register_UnityEngine_Physics_OverlapSphere_Internal_Injected();
 
 		//UnityEngine.SimulationMode UnityEngine.Physics::get_simulationMode()
 		void Register_UnityEngine_Physics_get_simulationMode();
@@ -4760,6 +6396,54 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.Physics2D
 
+	//Start Registrations for type : UnityEngine.PhysicsMaterial
+
+		//System.Single UnityEngine.PhysicsMaterial::get_bounciness_Injected(System.IntPtr)
+		void Register_UnityEngine_PhysicsMaterial_get_bounciness_Injected();
+		Register_UnityEngine_PhysicsMaterial_get_bounciness_Injected();
+
+		//System.Single UnityEngine.PhysicsMaterial::get_dynamicFriction_Injected(System.IntPtr)
+		void Register_UnityEngine_PhysicsMaterial_get_dynamicFriction_Injected();
+		Register_UnityEngine_PhysicsMaterial_get_dynamicFriction_Injected();
+
+		//System.Single UnityEngine.PhysicsMaterial::get_staticFriction_Injected(System.IntPtr)
+		void Register_UnityEngine_PhysicsMaterial_get_staticFriction_Injected();
+		Register_UnityEngine_PhysicsMaterial_get_staticFriction_Injected();
+
+		//System.Void UnityEngine.PhysicsMaterial::Internal_CreateDynamicsMaterial_Injected(UnityEngine.PhysicsMaterial,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_PhysicsMaterial_Internal_CreateDynamicsMaterial_Injected();
+		Register_UnityEngine_PhysicsMaterial_Internal_CreateDynamicsMaterial_Injected();
+
+		//System.Void UnityEngine.PhysicsMaterial::set_bounceCombine_Injected(System.IntPtr,UnityEngine.PhysicsMaterialCombine)
+		void Register_UnityEngine_PhysicsMaterial_set_bounceCombine_Injected();
+		Register_UnityEngine_PhysicsMaterial_set_bounceCombine_Injected();
+
+		//System.Void UnityEngine.PhysicsMaterial::set_bounciness_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_PhysicsMaterial_set_bounciness_Injected();
+		Register_UnityEngine_PhysicsMaterial_set_bounciness_Injected();
+
+		//System.Void UnityEngine.PhysicsMaterial::set_dynamicFriction_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_PhysicsMaterial_set_dynamicFriction_Injected();
+		Register_UnityEngine_PhysicsMaterial_set_dynamicFriction_Injected();
+
+		//System.Void UnityEngine.PhysicsMaterial::set_frictionCombine_Injected(System.IntPtr,UnityEngine.PhysicsMaterialCombine)
+		void Register_UnityEngine_PhysicsMaterial_set_frictionCombine_Injected();
+		Register_UnityEngine_PhysicsMaterial_set_frictionCombine_Injected();
+
+		//System.Void UnityEngine.PhysicsMaterial::set_staticFriction_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_PhysicsMaterial_set_staticFriction_Injected();
+		Register_UnityEngine_PhysicsMaterial_set_staticFriction_Injected();
+
+		//UnityEngine.PhysicsMaterialCombine UnityEngine.PhysicsMaterial::get_bounceCombine_Injected(System.IntPtr)
+		void Register_UnityEngine_PhysicsMaterial_get_bounceCombine_Injected();
+		Register_UnityEngine_PhysicsMaterial_get_bounceCombine_Injected();
+
+		//UnityEngine.PhysicsMaterialCombine UnityEngine.PhysicsMaterial::get_frictionCombine_Injected(System.IntPtr)
+		void Register_UnityEngine_PhysicsMaterial_get_frictionCombine_Injected();
+		Register_UnityEngine_PhysicsMaterial_get_frictionCombine_Injected();
+
+	//End Registrations for type : UnityEngine.PhysicsMaterial
+
 	//Start Registrations for type : UnityEngine.PhysicsScene
 
 		//System.Boolean UnityEngine.PhysicsScene::Internal_RaycastTest_Injected(UnityEngine.PhysicsScene&,UnityEngine.Ray&,System.Single,System.Int32,UnityEngine.QueryTriggerInteraction)
@@ -4770,13 +6454,33 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_PhysicsScene_Internal_Raycast_Injected();
 		Register_UnityEngine_PhysicsScene_Internal_Raycast_Injected();
 
+		//System.Boolean UnityEngine.PhysicsScene::IsEmpty_Internal_Injected(UnityEngine.PhysicsScene&)
+		void Register_UnityEngine_PhysicsScene_IsEmpty_Internal_Injected();
+		Register_UnityEngine_PhysicsScene_IsEmpty_Internal_Injected();
+
 		//System.Boolean UnityEngine.PhysicsScene::IsValid_Internal_Injected(UnityEngine.PhysicsScene&)
 		void Register_UnityEngine_PhysicsScene_IsValid_Internal_Injected();
 		Register_UnityEngine_PhysicsScene_IsValid_Internal_Injected();
 
+		//System.Boolean UnityEngine.PhysicsScene::Query_BoxCast_Injected(UnityEngine.PhysicsScene&,UnityEngine.Vector3&,UnityEngine.Vector3&,UnityEngine.Vector3&,UnityEngine.Quaternion&,System.Single,UnityEngine.RaycastHit&,System.Int32,UnityEngine.QueryTriggerInteraction)
+		void Register_UnityEngine_PhysicsScene_Query_BoxCast_Injected();
+		Register_UnityEngine_PhysicsScene_Query_BoxCast_Injected();
+
+		//System.Boolean UnityEngine.PhysicsScene::Query_CapsuleCast_Injected(UnityEngine.PhysicsScene&,UnityEngine.Vector3&,UnityEngine.Vector3&,System.Single,UnityEngine.Vector3&,System.Single,UnityEngine.RaycastHit&,System.Int32,UnityEngine.QueryTriggerInteraction)
+		void Register_UnityEngine_PhysicsScene_Query_CapsuleCast_Injected();
+		Register_UnityEngine_PhysicsScene_Query_CapsuleCast_Injected();
+
 		//System.Boolean UnityEngine.PhysicsScene::Query_SphereCast_Injected(UnityEngine.PhysicsScene&,UnityEngine.Vector3&,System.Single,UnityEngine.Vector3&,System.Single,UnityEngine.RaycastHit&,System.Int32,UnityEngine.QueryTriggerInteraction)
 		void Register_UnityEngine_PhysicsScene_Query_SphereCast_Injected();
 		Register_UnityEngine_PhysicsScene_Query_SphereCast_Injected();
+
+		//System.Int32 UnityEngine.PhysicsScene::Internal_BoxCastNonAlloc_Injected(UnityEngine.PhysicsScene&,UnityEngine.Vector3&,UnityEngine.Vector3&,UnityEngine.Vector3&,UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Quaternion&,System.Single,System.Int32,UnityEngine.QueryTriggerInteraction)
+		void Register_UnityEngine_PhysicsScene_Internal_BoxCastNonAlloc_Injected();
+		Register_UnityEngine_PhysicsScene_Internal_BoxCastNonAlloc_Injected();
+
+		//System.Int32 UnityEngine.PhysicsScene::Internal_CapsuleCastNonAlloc_Injected(UnityEngine.PhysicsScene&,UnityEngine.Vector3&,UnityEngine.Vector3&,System.Single,UnityEngine.Vector3&,UnityEngine.Bindings.ManagedSpanWrapper&,System.Single,System.Int32,UnityEngine.QueryTriggerInteraction)
+		void Register_UnityEngine_PhysicsScene_Internal_CapsuleCastNonAlloc_Injected();
+		Register_UnityEngine_PhysicsScene_Internal_CapsuleCastNonAlloc_Injected();
 
 		//System.Int32 UnityEngine.PhysicsScene::Internal_RaycastNonAlloc_Injected(UnityEngine.PhysicsScene&,UnityEngine.Ray&,UnityEngine.Bindings.ManagedSpanWrapper&,System.Single,System.Int32,UnityEngine.QueryTriggerInteraction)
 		void Register_UnityEngine_PhysicsScene_Internal_RaycastNonAlloc_Injected();
@@ -4797,6 +6501,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Int32 UnityEngine.PhysicsScene::OverlapSphereNonAlloc_Internal_Injected(UnityEngine.PhysicsScene&,UnityEngine.Vector3&,System.Single,UnityEngine.Collider[],System.Int32,UnityEngine.QueryTriggerInteraction)
 		void Register_UnityEngine_PhysicsScene_OverlapSphereNonAlloc_Internal_Injected();
 		Register_UnityEngine_PhysicsScene_OverlapSphereNonAlloc_Internal_Injected();
+
+		//System.Void UnityEngine.PhysicsScene::ReleasePhysicsSceneSimulationBuffers_Internal_Injected(UnityEngine.PhysicsScene&)
+		void Register_UnityEngine_PhysicsScene_ReleasePhysicsSceneSimulationBuffers_Internal_Injected();
+		Register_UnityEngine_PhysicsScene_ReleasePhysicsSceneSimulationBuffers_Internal_Injected();
 
 	//End Registrations for type : UnityEngine.PhysicsScene
 
@@ -4902,9 +6610,21 @@ void RegisterAllStrippedInternalCalls()
 
 	//Start Registrations for type : UnityEngine.PlayerPrefs
 
+		//System.Boolean UnityEngine.PlayerPrefs::TrySetInt_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,System.Int32)
+		void Register_UnityEngine_PlayerPrefs_TrySetInt_Injected();
+		Register_UnityEngine_PlayerPrefs_TrySetInt_Injected();
+
 		//System.Boolean UnityEngine.PlayerPrefs::TrySetSetString_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_PlayerPrefs_TrySetSetString_Injected();
 		Register_UnityEngine_PlayerPrefs_TrySetSetString_Injected();
+
+		//System.Int32 UnityEngine.PlayerPrefs::GetInt_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,System.Int32)
+		void Register_UnityEngine_PlayerPrefs_GetInt_Injected();
+		Register_UnityEngine_PlayerPrefs_GetInt_Injected();
+
+		//System.Void UnityEngine.PlayerPrefs::DeleteKey_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_PlayerPrefs_DeleteKey_Injected();
+		Register_UnityEngine_PlayerPrefs_DeleteKey_Injected();
 
 		//System.Void UnityEngine.PlayerPrefs::GetString_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_PlayerPrefs_GetString_Injected();
@@ -5083,6 +6803,22 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_Random_set_state_Injected();
 
 	//End Registrations for type : UnityEngine.Random
+
+	//Start Registrations for type : UnityEngine.RaycastCommand
+
+		//System.Void UnityEngine.RaycastCommand::ScheduleRaycastBatch_Injected(Unity.Jobs.LowLevel.Unsafe.JobsUtility/JobScheduleParameters&,System.Void*,System.Int32,System.Void*,System.Int32,System.Int32,System.Int32,Unity.Jobs.JobHandle&)
+		void Register_UnityEngine_RaycastCommand_ScheduleRaycastBatch_Injected();
+		Register_UnityEngine_RaycastCommand_ScheduleRaycastBatch_Injected();
+
+	//End Registrations for type : UnityEngine.RaycastCommand
+
+	//Start Registrations for type : UnityEngine.RaycastHit
+
+		//System.Void UnityEngine.RaycastHit::CalculateRaycastTexCoord_Injected(UnityEngine.EntityId&,UnityEngine.Vector2&,UnityEngine.Vector3&,System.UInt32,System.Int32,UnityEngine.Vector2&)
+		void Register_UnityEngine_RaycastHit_CalculateRaycastTexCoord_Injected();
+		Register_UnityEngine_RaycastHit_CalculateRaycastTexCoord_Injected();
+
+	//End Registrations for type : UnityEngine.RaycastHit
 
 	//Start Registrations for type : UnityEngine.RectOffset
 
@@ -5273,6 +7009,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.IntPtr UnityEngine.Renderer::GetSharedMaterial_Injected(System.IntPtr)
 		void Register_UnityEngine_Renderer_GetSharedMaterial_Injected();
 		Register_UnityEngine_Renderer_GetSharedMaterial_Injected();
+
+		//System.Void UnityEngine.Renderer::GetLightmapST_Injected(System.IntPtr,UnityEngineInternal.LightmapType,UnityEngine.Vector4&)
+		void Register_UnityEngine_Renderer_GetLightmapST_Injected();
+		Register_UnityEngine_Renderer_GetLightmapST_Injected();
 
 		//System.Void UnityEngine.Renderer::Internal_SetSpriteMaskInteraction_Injected(System.IntPtr,UnityEngine.SpriteMaskInteraction)
 		void Register_UnityEngine_Renderer_Internal_SetSpriteMaskInteraction_Injected();
@@ -6734,9 +8474,33 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Rigidbody_IsSleeping_Injected();
 		Register_UnityEngine_Rigidbody_IsSleeping_Injected();
 
+		//System.Boolean UnityEngine.Rigidbody::get_automaticCenterOfMass_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_get_automaticCenterOfMass_Injected();
+		Register_UnityEngine_Rigidbody_get_automaticCenterOfMass_Injected();
+
+		//System.Boolean UnityEngine.Rigidbody::get_automaticInertiaTensor_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_get_automaticInertiaTensor_Injected();
+		Register_UnityEngine_Rigidbody_get_automaticInertiaTensor_Injected();
+
+		//System.Boolean UnityEngine.Rigidbody::get_detectCollisions_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_get_detectCollisions_Injected();
+		Register_UnityEngine_Rigidbody_get_detectCollisions_Injected();
+
 		//System.Boolean UnityEngine.Rigidbody::get_isKinematic_Injected(System.IntPtr)
 		void Register_UnityEngine_Rigidbody_get_isKinematic_Injected();
 		Register_UnityEngine_Rigidbody_get_isKinematic_Injected();
+
+		//System.Boolean UnityEngine.Rigidbody::get_useGravity_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_get_useGravity_Injected();
+		Register_UnityEngine_Rigidbody_get_useGravity_Injected();
+
+		//System.Int32 UnityEngine.Rigidbody::get_solverIterations_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_get_solverIterations_Injected();
+		Register_UnityEngine_Rigidbody_get_solverIterations_Injected();
+
+		//System.Int32 UnityEngine.Rigidbody::get_solverVelocityIterations_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_get_solverVelocityIterations_Injected();
+		Register_UnityEngine_Rigidbody_get_solverVelocityIterations_Injected();
 
 		//System.Single UnityEngine.Rigidbody::get_angularDamping_Injected(System.IntPtr)
 		void Register_UnityEngine_Rigidbody_get_angularDamping_Injected();
@@ -6750,17 +8514,101 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Rigidbody_get_mass_Injected();
 		Register_UnityEngine_Rigidbody_get_mass_Injected();
 
+		//System.Single UnityEngine.Rigidbody::get_maxAngularVelocity_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_get_maxAngularVelocity_Injected();
+		Register_UnityEngine_Rigidbody_get_maxAngularVelocity_Injected();
+
+		//System.Single UnityEngine.Rigidbody::get_maxDepenetrationVelocity_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_get_maxDepenetrationVelocity_Injected();
+		Register_UnityEngine_Rigidbody_get_maxDepenetrationVelocity_Injected();
+
+		//System.Single UnityEngine.Rigidbody::get_maxLinearVelocity_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_get_maxLinearVelocity_Injected();
+		Register_UnityEngine_Rigidbody_get_maxLinearVelocity_Injected();
+
+		//System.Single UnityEngine.Rigidbody::get_sleepThreshold_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_get_sleepThreshold_Injected();
+		Register_UnityEngine_Rigidbody_get_sleepThreshold_Injected();
+
+		//System.Void UnityEngine.Rigidbody::AddExplosionForce_Injected(System.IntPtr,System.Single,UnityEngine.Vector3&,System.Single,System.Single,UnityEngine.ForceMode)
+		void Register_UnityEngine_Rigidbody_AddExplosionForce_Injected();
+		Register_UnityEngine_Rigidbody_AddExplosionForce_Injected();
+
+		//System.Void UnityEngine.Rigidbody::AddForceAtPosition_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Vector3&,UnityEngine.ForceMode)
+		void Register_UnityEngine_Rigidbody_AddForceAtPosition_Injected();
+		Register_UnityEngine_Rigidbody_AddForceAtPosition_Injected();
+
 		//System.Void UnityEngine.Rigidbody::AddForce_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.ForceMode)
 		void Register_UnityEngine_Rigidbody_AddForce_Injected();
 		Register_UnityEngine_Rigidbody_AddForce_Injected();
+
+		//System.Void UnityEngine.Rigidbody::AddRelativeForce_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.ForceMode)
+		void Register_UnityEngine_Rigidbody_AddRelativeForce_Injected();
+		Register_UnityEngine_Rigidbody_AddRelativeForce_Injected();
+
+		//System.Void UnityEngine.Rigidbody::AddRelativeTorque_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.ForceMode)
+		void Register_UnityEngine_Rigidbody_AddRelativeTorque_Injected();
+		Register_UnityEngine_Rigidbody_AddRelativeTorque_Injected();
 
 		//System.Void UnityEngine.Rigidbody::AddTorque_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.ForceMode)
 		void Register_UnityEngine_Rigidbody_AddTorque_Injected();
 		Register_UnityEngine_Rigidbody_AddTorque_Injected();
 
+		//System.Void UnityEngine.Rigidbody::GetAccumulatedForce_Injected(System.IntPtr,System.Single,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_GetAccumulatedForce_Injected();
+		Register_UnityEngine_Rigidbody_GetAccumulatedForce_Injected();
+
+		//System.Void UnityEngine.Rigidbody::GetAccumulatedTorque_Injected(System.IntPtr,System.Single,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_GetAccumulatedTorque_Injected();
+		Register_UnityEngine_Rigidbody_GetAccumulatedTorque_Injected();
+
+		//System.Void UnityEngine.Rigidbody::GetPointVelocity_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_GetPointVelocity_Injected();
+		Register_UnityEngine_Rigidbody_GetPointVelocity_Injected();
+
+		//System.Void UnityEngine.Rigidbody::GetRelativePointVelocity_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_GetRelativePointVelocity_Injected();
+		Register_UnityEngine_Rigidbody_GetRelativePointVelocity_Injected();
+
+		//System.Void UnityEngine.Rigidbody::Internal_ClosestPointOnBounds_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Vector3&,System.Single&)
+		void Register_UnityEngine_Rigidbody_Internal_ClosestPointOnBounds_Injected();
+		Register_UnityEngine_Rigidbody_Internal_ClosestPointOnBounds_Injected();
+
+		//System.Void UnityEngine.Rigidbody::Internal_SweepTestAll_Injected(System.IntPtr,UnityEngine.Vector3&,System.Single,UnityEngine.QueryTriggerInteraction,UnityEngine.Bindings.BlittableArrayWrapper&)
+		void Register_UnityEngine_Rigidbody_Internal_SweepTestAll_Injected();
+		Register_UnityEngine_Rigidbody_Internal_SweepTestAll_Injected();
+
+		//System.Void UnityEngine.Rigidbody::MovePosition_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_MovePosition_Injected();
+		Register_UnityEngine_Rigidbody_MovePosition_Injected();
+
+		//System.Void UnityEngine.Rigidbody::MoveRotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Rigidbody_MoveRotation_Injected();
+		Register_UnityEngine_Rigidbody_MoveRotation_Injected();
+
+		//System.Void UnityEngine.Rigidbody::Move_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Rigidbody_Move_Injected();
+		Register_UnityEngine_Rigidbody_Move_Injected();
+
+		//System.Void UnityEngine.Rigidbody::PublishTransform_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_PublishTransform_Injected();
+		Register_UnityEngine_Rigidbody_PublishTransform_Injected();
+
+		//System.Void UnityEngine.Rigidbody::ResetCenterOfMass_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_ResetCenterOfMass_Injected();
+		Register_UnityEngine_Rigidbody_ResetCenterOfMass_Injected();
+
+		//System.Void UnityEngine.Rigidbody::ResetInertiaTensor_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_ResetInertiaTensor_Injected();
+		Register_UnityEngine_Rigidbody_ResetInertiaTensor_Injected();
+
 		//System.Void UnityEngine.Rigidbody::Sleep_Injected(System.IntPtr)
 		void Register_UnityEngine_Rigidbody_Sleep_Injected();
 		Register_UnityEngine_Rigidbody_Sleep_Injected();
+
+		//System.Void UnityEngine.Rigidbody::SweepTest_Injected(System.IntPtr,UnityEngine.Vector3&,System.Single,UnityEngine.QueryTriggerInteraction,System.Boolean&,UnityEngine.RaycastHit&)
+		void Register_UnityEngine_Rigidbody_SweepTest_Injected();
+		Register_UnityEngine_Rigidbody_SweepTest_Injected();
 
 		//System.Void UnityEngine.Rigidbody::WakeUp_Injected(System.IntPtr)
 		void Register_UnityEngine_Rigidbody_WakeUp_Injected();
@@ -6769,6 +8617,22 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.Rigidbody::get_angularVelocity_Injected(System.IntPtr,UnityEngine.Vector3&)
 		void Register_UnityEngine_Rigidbody_get_angularVelocity_Injected();
 		Register_UnityEngine_Rigidbody_get_angularVelocity_Injected();
+
+		//System.Void UnityEngine.Rigidbody::get_centerOfMass_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_get_centerOfMass_Injected();
+		Register_UnityEngine_Rigidbody_get_centerOfMass_Injected();
+
+		//System.Void UnityEngine.Rigidbody::get_excludeLayers_Injected(System.IntPtr,UnityEngine.LayerMask&)
+		void Register_UnityEngine_Rigidbody_get_excludeLayers_Injected();
+		Register_UnityEngine_Rigidbody_get_excludeLayers_Injected();
+
+		//System.Void UnityEngine.Rigidbody::get_includeLayers_Injected(System.IntPtr,UnityEngine.LayerMask&)
+		void Register_UnityEngine_Rigidbody_get_includeLayers_Injected();
+		Register_UnityEngine_Rigidbody_get_includeLayers_Injected();
+
+		//System.Void UnityEngine.Rigidbody::get_inertiaTensorRotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Rigidbody_get_inertiaTensorRotation_Injected();
+		Register_UnityEngine_Rigidbody_get_inertiaTensorRotation_Injected();
 
 		//System.Void UnityEngine.Rigidbody::get_inertiaTensor_Injected(System.IntPtr,UnityEngine.Vector3&)
 		void Register_UnityEngine_Rigidbody_get_inertiaTensor_Injected();
@@ -6786,6 +8650,14 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Rigidbody_get_rotation_Injected();
 		Register_UnityEngine_Rigidbody_get_rotation_Injected();
 
+		//System.Void UnityEngine.Rigidbody::get_worldCenterOfMass_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_get_worldCenterOfMass_Injected();
+		Register_UnityEngine_Rigidbody_get_worldCenterOfMass_Injected();
+
+		//System.Void UnityEngine.Rigidbody::get_worldInertiaTensorMatrix_Injected(System.IntPtr,UnityEngine.Matrix4x4&)
+		void Register_UnityEngine_Rigidbody_get_worldInertiaTensorMatrix_Injected();
+		Register_UnityEngine_Rigidbody_get_worldInertiaTensorMatrix_Injected();
+
 		//System.Void UnityEngine.Rigidbody::set_angularDamping_Injected(System.IntPtr,System.Single)
 		void Register_UnityEngine_Rigidbody_set_angularDamping_Injected();
 		Register_UnityEngine_Rigidbody_set_angularDamping_Injected();
@@ -6794,6 +8666,22 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Rigidbody_set_angularVelocity_Injected();
 		Register_UnityEngine_Rigidbody_set_angularVelocity_Injected();
 
+		//System.Void UnityEngine.Rigidbody::set_automaticCenterOfMass_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Rigidbody_set_automaticCenterOfMass_Injected();
+		Register_UnityEngine_Rigidbody_set_automaticCenterOfMass_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_automaticInertiaTensor_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Rigidbody_set_automaticInertiaTensor_Injected();
+		Register_UnityEngine_Rigidbody_set_automaticInertiaTensor_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_centerOfMass_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_set_centerOfMass_Injected();
+		Register_UnityEngine_Rigidbody_set_centerOfMass_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_collisionDetectionMode_Injected(System.IntPtr,UnityEngine.CollisionDetectionMode)
+		void Register_UnityEngine_Rigidbody_set_collisionDetectionMode_Injected();
+		Register_UnityEngine_Rigidbody_set_collisionDetectionMode_Injected();
+
 		//System.Void UnityEngine.Rigidbody::set_constraints_Injected(System.IntPtr,UnityEngine.RigidbodyConstraints)
 		void Register_UnityEngine_Rigidbody_set_constraints_Injected();
 		Register_UnityEngine_Rigidbody_set_constraints_Injected();
@@ -6801,6 +8689,18 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.Rigidbody::set_detectCollisions_Injected(System.IntPtr,System.Boolean)
 		void Register_UnityEngine_Rigidbody_set_detectCollisions_Injected();
 		Register_UnityEngine_Rigidbody_set_detectCollisions_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_excludeLayers_Injected(System.IntPtr,UnityEngine.LayerMask&)
+		void Register_UnityEngine_Rigidbody_set_excludeLayers_Injected();
+		Register_UnityEngine_Rigidbody_set_excludeLayers_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_includeLayers_Injected(System.IntPtr,UnityEngine.LayerMask&)
+		void Register_UnityEngine_Rigidbody_set_includeLayers_Injected();
+		Register_UnityEngine_Rigidbody_set_includeLayers_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_inertiaTensorRotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Rigidbody_set_inertiaTensorRotation_Injected();
+		Register_UnityEngine_Rigidbody_set_inertiaTensorRotation_Injected();
 
 		//System.Void UnityEngine.Rigidbody::set_inertiaTensor_Injected(System.IntPtr,UnityEngine.Vector3&)
 		void Register_UnityEngine_Rigidbody_set_inertiaTensor_Injected();
@@ -6826,6 +8726,18 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Rigidbody_set_mass_Injected();
 		Register_UnityEngine_Rigidbody_set_mass_Injected();
 
+		//System.Void UnityEngine.Rigidbody::set_maxAngularVelocity_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Rigidbody_set_maxAngularVelocity_Injected();
+		Register_UnityEngine_Rigidbody_set_maxAngularVelocity_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_maxDepenetrationVelocity_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Rigidbody_set_maxDepenetrationVelocity_Injected();
+		Register_UnityEngine_Rigidbody_set_maxDepenetrationVelocity_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_maxLinearVelocity_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Rigidbody_set_maxLinearVelocity_Injected();
+		Register_UnityEngine_Rigidbody_set_maxLinearVelocity_Injected();
+
 		//System.Void UnityEngine.Rigidbody::set_position_Injected(System.IntPtr,UnityEngine.Vector3&)
 		void Register_UnityEngine_Rigidbody_set_position_Injected();
 		Register_UnityEngine_Rigidbody_set_position_Injected();
@@ -6833,6 +8745,26 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.Rigidbody::set_rotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
 		void Register_UnityEngine_Rigidbody_set_rotation_Injected();
 		Register_UnityEngine_Rigidbody_set_rotation_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_sleepThreshold_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Rigidbody_set_sleepThreshold_Injected();
+		Register_UnityEngine_Rigidbody_set_sleepThreshold_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_solverIterations_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_Rigidbody_set_solverIterations_Injected();
+		Register_UnityEngine_Rigidbody_set_solverIterations_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_solverVelocityIterations_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_Rigidbody_set_solverVelocityIterations_Injected();
+		Register_UnityEngine_Rigidbody_set_solverVelocityIterations_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_useGravity_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Rigidbody_set_useGravity_Injected();
+		Register_UnityEngine_Rigidbody_set_useGravity_Injected();
+
+		//UnityEngine.CollisionDetectionMode UnityEngine.Rigidbody::get_collisionDetectionMode_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_get_collisionDetectionMode_Injected();
+		Register_UnityEngine_Rigidbody_get_collisionDetectionMode_Injected();
 
 		//UnityEngine.RigidbodyConstraints UnityEngine.Rigidbody::get_constraints_Injected(System.IntPtr)
 		void Register_UnityEngine_Rigidbody_get_constraints_Injected();
@@ -7376,7 +9308,23 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.SortingLayer
 
+	//Start Registrations for type : UnityEngine.SpherecastCommand
+
+		//System.Void UnityEngine.SpherecastCommand::ScheduleSpherecastBatch_Injected(Unity.Jobs.LowLevel.Unsafe.JobsUtility/JobScheduleParameters&,System.Void*,System.Int32,System.Void*,System.Int32,System.Int32,System.Int32,Unity.Jobs.JobHandle&)
+		void Register_UnityEngine_SpherecastCommand_ScheduleSpherecastBatch_Injected();
+		Register_UnityEngine_SpherecastCommand_ScheduleSpherecastBatch_Injected();
+
+	//End Registrations for type : UnityEngine.SpherecastCommand
+
 	//Start Registrations for type : UnityEngine.SphereCollider
+
+		//System.Single UnityEngine.SphereCollider::get_radius_Injected(System.IntPtr)
+		void Register_UnityEngine_SphereCollider_get_radius_Injected();
+		Register_UnityEngine_SphereCollider_get_radius_Injected();
+
+		//System.Void UnityEngine.SphereCollider::get_center_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_SphereCollider_get_center_Injected();
+		Register_UnityEngine_SphereCollider_get_center_Injected();
 
 		//System.Void UnityEngine.SphereCollider::set_center_Injected(System.IntPtr,UnityEngine.Vector3&)
 		void Register_UnityEngine_SphereCollider_set_center_Injected();
@@ -7387,6 +9335,50 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_SphereCollider_set_radius_Injected();
 
 	//End Registrations for type : UnityEngine.SphereCollider
+
+	//Start Registrations for type : UnityEngine.SpringJoint
+
+		//System.Single UnityEngine.SpringJoint::get_damper_Injected(System.IntPtr)
+		void Register_UnityEngine_SpringJoint_get_damper_Injected();
+		Register_UnityEngine_SpringJoint_get_damper_Injected();
+
+		//System.Single UnityEngine.SpringJoint::get_maxDistance_Injected(System.IntPtr)
+		void Register_UnityEngine_SpringJoint_get_maxDistance_Injected();
+		Register_UnityEngine_SpringJoint_get_maxDistance_Injected();
+
+		//System.Single UnityEngine.SpringJoint::get_minDistance_Injected(System.IntPtr)
+		void Register_UnityEngine_SpringJoint_get_minDistance_Injected();
+		Register_UnityEngine_SpringJoint_get_minDistance_Injected();
+
+		//System.Single UnityEngine.SpringJoint::get_spring_Injected(System.IntPtr)
+		void Register_UnityEngine_SpringJoint_get_spring_Injected();
+		Register_UnityEngine_SpringJoint_get_spring_Injected();
+
+		//System.Single UnityEngine.SpringJoint::get_tolerance_Injected(System.IntPtr)
+		void Register_UnityEngine_SpringJoint_get_tolerance_Injected();
+		Register_UnityEngine_SpringJoint_get_tolerance_Injected();
+
+		//System.Void UnityEngine.SpringJoint::set_damper_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_SpringJoint_set_damper_Injected();
+		Register_UnityEngine_SpringJoint_set_damper_Injected();
+
+		//System.Void UnityEngine.SpringJoint::set_maxDistance_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_SpringJoint_set_maxDistance_Injected();
+		Register_UnityEngine_SpringJoint_set_maxDistance_Injected();
+
+		//System.Void UnityEngine.SpringJoint::set_minDistance_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_SpringJoint_set_minDistance_Injected();
+		Register_UnityEngine_SpringJoint_set_minDistance_Injected();
+
+		//System.Void UnityEngine.SpringJoint::set_spring_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_SpringJoint_set_spring_Injected();
+		Register_UnityEngine_SpringJoint_set_spring_Injected();
+
+		//System.Void UnityEngine.SpringJoint::set_tolerance_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_SpringJoint_set_tolerance_Injected();
+		Register_UnityEngine_SpringJoint_set_tolerance_Injected();
+
+	//End Registrations for type : UnityEngine.SpringJoint
 
 	//Start Registrations for type : UnityEngine.Sprite
 
@@ -7677,6 +9669,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.SystemInfo::GetDeviceModel_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_SystemInfo_GetDeviceModel_Injected();
 		Register_UnityEngine_SystemInfo_GetDeviceModel_Injected();
+
+		//System.Void UnityEngine.SystemInfo::GetDeviceName_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_SystemInfo_GetDeviceName_Injected();
+		Register_UnityEngine_SystemInfo_GetDeviceName_Injected();
 
 		//System.Void UnityEngine.SystemInfo::GetGraphicsDeviceName_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_SystemInfo_GetGraphicsDeviceName_Injected();
@@ -8405,6 +10401,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Double UnityEngine.Time::get_timeAsDouble()
 		void Register_UnityEngine_Time_get_timeAsDouble();
 		Register_UnityEngine_Time_get_timeAsDouble();
+
+		//System.Double UnityEngine.Time::get_unscaledTimeAsDouble()
+		void Register_UnityEngine_Time_get_unscaledTimeAsDouble();
+		Register_UnityEngine_Time_get_unscaledTimeAsDouble();
 
 		//System.Int32 UnityEngine.Time::get_frameCount()
 		void Register_UnityEngine_Time_get_frameCount();
